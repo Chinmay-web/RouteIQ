@@ -197,7 +197,7 @@ export default function AlgorithmsPage() {
         />
       )}
 
-      <p className="text-xs leading-relaxed text-slate-500">
+      <p className="text-xs leading-relaxed text-slate-600">
         Benchmark results are derived from synthetic payment
         simulations and do not represent actual payment
         processor performance.

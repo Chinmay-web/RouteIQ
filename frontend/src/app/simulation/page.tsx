@@ -90,7 +90,7 @@ export default function SimulationPage() {
           className={`border-b-2 pb-3 text-sm font-medium transition-colors ${
             activeTab === "simulation"
               ? "border-[#3158d4] text-[#3158d4]"
-              : "border-transparent text-slate-500 hover:text-slate-900"
+              : "border-transparent text-slate-600 hover:text-slate-900"
           }`}
         >
           Individual experiment
@@ -103,7 +103,7 @@ export default function SimulationPage() {
           className={`border-b-2 pb-3 text-sm font-medium transition-colors ${
             activeTab === "comparison"
               ? "border-[#3158d4] text-[#3158d4]"
-              : "border-transparent text-slate-500 hover:text-slate-900"
+              : "border-transparent text-slate-600 hover:text-slate-900"
           }`}
         >
           Strategy comparison
