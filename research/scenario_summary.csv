@@ -1,0 +1,6 @@
+scenario,Expected Value,Highest Approval,Lifetime Average,Lowest Cost,Optimized Sliding Window,Original Sliding Window,Random
+gradual_degradation,72075.96,71777.14,80817.06,81545.97,82178.74,82040.79,78924.05
+permanent_disruption,70433.87,70106.04,80853.13,81545.97,82460.22,82093.51,78354.78
+recurring_disruptions,74188.63,74002.13,81512.19,81545.97,82685.86,82119.29,79670.0
+stable,84621.08,84619.42,83369.41,81545.97,83420.31,83373.72,83241.88
+temporary_disruption,73300.23,73119.94,80725.08,81545.97,82419.9,81904.81,79366.65

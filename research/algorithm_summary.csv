@@ -1,0 +1,8 @@
+algorithm,mean_profit,mean_approval,mean_fees,mean_latency
+Expected Value,74923.95,87.23,7062.59,239.26
+Highest Approval,74724.93,86.88,7172.62,250.0
+Lifetime Average,81455.37,93.34,6757.81,177.44
+Lowest Cost,81545.97,92.0,5400.11,120.0
+Optimized Sliding Window,82633.01,94.92,7080.93,178.14
+Original Sliding Window,82306.42,94.36,6901.06,178.13
+Random,79911.47,91.59,6654.82,183.32

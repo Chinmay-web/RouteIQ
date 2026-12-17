@@ -1,0 +1,301 @@
+seed,algorithm,profit,approval_rate,fees,latency
+130,Lifetime Average,38489.11,86.4,3345.15,195.08
+130,Original Sliding Window,40436.63,90.6,3119.95,154.08
+130,Optimized Sliding Window,41038.73,92.4,3516.05,174.84
+131,Lifetime Average,41841.43,94.0,3381.03,162.84
+131,Original Sliding Window,41627.87,93.8,3220.76,153.26
+131,Optimized Sliding Window,40289.7,90.4,2738.51,131.48
+132,Lifetime Average,37247.65,84.2,3284.1,197.3
+132,Original Sliding Window,42153.7,93.2,3106.96,145.12
+132,Optimized Sliding Window,42140.63,95.4,3631.4,175.62
+133,Lifetime Average,36756.26,82.6,3235.07,202.9
+133,Original Sliding Window,40724.02,92.2,3563.38,183.16
+133,Optimized Sliding Window,42980.39,96.0,3311.14,150.9
+134,Lifetime Average,42384.83,95.8,3689.33,179.4
+134,Original Sliding Window,41053.21,90.8,2754.79,126.36
+134,Optimized Sliding Window,42605.24,96.4,3672.14,175.12
+135,Lifetime Average,30027.04,68.8,2812.53,235.72
+135,Original Sliding Window,41130.98,91.8,3606.68,186.3
+135,Optimized Sliding Window,41976.44,93.8,3392.03,165.0
+136,Lifetime Average,40232.24,90.4,2707.11,126.08
+136,Original Sliding Window,39224.93,89.4,2984.31,148.24
+136,Optimized Sliding Window,41929.13,94.6,3692.34,179.54
+137,Lifetime Average,42835.38,96.6,3744.32,179.62
+137,Original Sliding Window,42525.2,94.8,3397.48,160.42
+137,Optimized Sliding Window,42402.51,93.0,2834.24,125.42
+138,Lifetime Average,43079.6,96.4,3758.94,180.54
+138,Original Sliding Window,39923.09,88.6,2788.65,144.66
+138,Optimized Sliding Window,41411.75,91.4,2771.85,128.74
+139,Lifetime Average,41736.52,93.6,3664.92,187.04
+139,Original Sliding Window,41783.6,93.4,3652.55,186.06
+139,Optimized Sliding Window,40520.26,90.6,2773.4,130.46
+140,Lifetime Average,42307.2,95.8,3685.61,180.34
+140,Original Sliding Window,40181.81,92.2,3306.81,167.38
+140,Optimized Sliding Window,39552.1,88.2,2943.05,151.64
+141,Lifetime Average,37788.81,84.4,3337.09,205.48
+141,Original Sliding Window,41479.83,92.0,3080.54,147.76
+141,Optimized Sliding Window,42107.6,94.4,3681.35,180.78
+142,Lifetime Average,41180.13,90.2,2857.54,144.02
+142,Original Sliding Window,41224.04,91.0,2861.94,139.4
+142,Optimized Sliding Window,42143.88,94.2,3200.28,153.78
+143,Lifetime Average,43377.73,98.0,3796.58,180.5
+143,Original Sliding Window,43078.44,97.6,3770.49,180.78
+143,Optimized Sliding Window,40995.88,90.8,2782.83,132.8
+144,Lifetime Average,36104.69,80.6,3188.86,206.7
+144,Original Sliding Window,42471.94,95.4,3678.74,180.1
+144,Optimized Sliding Window,41876.36,92.6,3135.0,146.98
+145,Lifetime Average,41957.32,93.2,3018.35,137.12
+145,Original Sliding Window,42137.41,94.2,3348.25,159.08
+145,Optimized Sliding Window,42064.09,95.0,3625.28,174.84
+146,Lifetime Average,41532.98,92.6,3588.59,179.46
+146,Original Sliding Window,40335.17,90.2,2982.88,148.32
+146,Optimized Sliding Window,41851.59,94.0,3670.21,180.6
+147,Lifetime Average,42625.25,95.2,3686.03,177.78
+147,Original Sliding Window,41054.53,90.4,2810.38,133.42
+147,Optimized Sliding Window,40772.88,91.4,3631.95,190.54
+148,Lifetime Average,42017.38,94.4,3650.51,179.14
+148,Original Sliding Window,42073.7,93.4,3314.31,159.34
+148,Optimized Sliding Window,42062.19,92.4,2812.01,126.44
+149,Lifetime Average,42074.93,95.4,3660.26,179.08
+149,Original Sliding Window,41368.68,93.2,3597.42,184.38
+149,Optimized Sliding Window,41877.28,93.2,2810.19,125.04
+150,Lifetime Average,42286.39,95.6,3658.42,178.98
+150,Original Sliding Window,41999.06,94.8,3634.92,181.08
+150,Optimized Sliding Window,42049.3,94.8,3688.06,185.36
+151,Lifetime Average,35061.03,77.8,2818.32,192.04
+151,Original Sliding Window,40249.53,89.4,2724.97,130.16
+151,Optimized Sliding Window,41348.14,93.2,3641.88,185.48
+152,Lifetime Average,40711.84,90.6,2757.53,128.92
+152,Original Sliding Window,39987.54,88.8,2778.13,141.92
+152,Optimized Sliding Window,42781.94,96.4,3748.58,179.88
+153,Lifetime Average,37828.82,83.6,2684.82,155.54
+153,Original Sliding Window,41267.7,91.2,3267.85,164.28
+153,Optimized Sliding Window,42786.49,95.2,3736.92,180.02
+154,Lifetime Average,41373.42,91.6,2800.0,127.32
+154,Original Sliding Window,42119.75,94.0,3323.65,159.2
+154,Optimized Sliding Window,42702.51,95.2,3729.06,180.42
+155,Lifetime Average,39320.83,88.2,3447.59,193.16
+155,Original Sliding Window,41393.78,92.0,2809.03,127.88
+155,Optimized Sliding Window,42040.86,94.8,3624.15,174.84
+156,Lifetime Average,42236.04,93.6,2841.62,126.46
+156,Original Sliding Window,42524.14,94.6,3171.4,145.66
+156,Optimized Sliding Window,42017.62,93.8,3162.03,145.7
+157,Lifetime Average,34092.1,76.8,2821.62,204.78
+157,Original Sliding Window,41070.51,91.8,3314.57,169.26
+157,Optimized Sliding Window,42545.84,95.6,3649.35,175.32
+158,Lifetime Average,41773.56,92.0,2783.19,126.32
+158,Original Sliding Window,39351.01,86.8,3149.37,174.36
+158,Optimized Sliding Window,41804.65,94.0,3658.28,180.28
+159,Lifetime Average,41799.93,94.6,3537.77,174.16
+159,Original Sliding Window,42020.36,93.8,3304.21,159.18
+159,Optimized Sliding Window,42873.08,96.8,3761.85,180.28
+160,Lifetime Average,39530.24,87.8,3450.4,197.32
+160,Original Sliding Window,41439.85,92.6,3322.55,162.86
+160,Optimized Sliding Window,41309.72,92.4,2791.29,126.34
+161,Lifetime Average,29588.85,67.0,2740.39,237.3
+161,Original Sliding Window,39932.17,91.0,3197.2,162.22
+161,Optimized Sliding Window,39335.61,89.0,3105.12,166.94
+162,Lifetime Average,41273.36,93.8,3559.06,175.76
+162,Original Sliding Window,38986.0,84.2,2802.3,156.98
+162,Optimized Sliding Window,41656.68,92.4,3251.02,156.66
+163,Lifetime Average,30074.16,67.4,2736.74,238.18
+163,Original Sliding Window,40716.91,90.2,3059.24,147.92
+163,Optimized Sliding Window,42329.51,95.0,3702.82,180.32
+164,Lifetime Average,40246.51,91.8,3557.86,185.22
+164,Original Sliding Window,41895.65,95.0,3678.05,180.32
+164,Optimized Sliding Window,41882.2,93.4,3208.98,148.6
+165,Lifetime Average,42828.62,96.2,3736.03,180.72
+165,Original Sliding Window,40764.05,90.6,3159.83,160.82
+165,Optimized Sliding Window,43214.16,96.2,3714.02,175.48
+166,Lifetime Average,39844.31,90.8,3306.78,171.72
+166,Original Sliding Window,39499.07,89.6,3023.75,154.74
+166,Optimized Sliding Window,41149.45,94.4,3650.9,179.4
+167,Lifetime Average,42519.68,95.4,3699.92,180.54
+167,Original Sliding Window,40447.55,91.4,3336.84,174.48
+167,Optimized Sliding Window,40137.67,90.4,3186.42,165.74
+168,Lifetime Average,42663.55,95.6,3517.75,168.24
+168,Original Sliding Window,42653.32,95.8,3598.17,172.82
+168,Optimized Sliding Window,41928.66,93.8,3656.79,184.92
+169,Lifetime Average,41423.17,92.6,3592.46,180.74
+169,Original Sliding Window,40648.05,90.4,3216.38,163.18
+169,Optimized Sliding Window,42246.58,94.4,3676.11,180.16
+170,Lifetime Average,40875.81,92.0,3559.99,186.82
+170,Original Sliding Window,41105.78,92.6,3278.94,165.34
+170,Optimized Sliding Window,41654.61,91.8,2810.06,125.32
+171,Lifetime Average,38597.32,85.8,2808.77,159.9
+171,Original Sliding Window,41635.22,92.6,3244.36,156.38
+171,Optimized Sliding Window,40552.74,90.4,2800.67,134.54
+172,Lifetime Average,41779.57,94.6,3600.87,179.26
+172,Original Sliding Window,41144.96,91.0,2740.31,126.3
+172,Optimized Sliding Window,41197.89,93.0,3602.81,185.64
+173,Lifetime Average,41521.28,92.0,2817.98,128.0
+173,Original Sliding Window,41544.11,91.6,3188.37,155.94
+173,Optimized Sliding Window,41088.71,91.4,2779.28,131.42
+174,Lifetime Average,33600.83,75.6,2754.75,201.14
+174,Original Sliding Window,40449.79,87.8,3044.2,155.56
+174,Optimized Sliding Window,42400.81,95.4,3699.92,180.7
+175,Lifetime Average,40508.45,89.6,2699.55,125.02
+175,Original Sliding Window,41794.06,93.4,3209.6,151.06
+175,Optimized Sliding Window,39996.67,89.4,2722.47,130.5
+176,Lifetime Average,41105.69,94.0,3590.84,180.26
+176,Original Sliding Window,40498.54,91.4,3082.78,154.64
+176,Optimized Sliding Window,41465.36,95.0,3664.89,180.14
+177,Lifetime Average,42338.98,94.8,3656.31,178.48
+177,Original Sliding Window,41276.53,92.0,3471.39,174.44
+177,Optimized Sliding Window,42247.48,94.4,3634.4,175.2
+178,Lifetime Average,41555.34,91.8,2829.81,129.0
+178,Original Sliding Window,41190.63,93.0,3085.27,145.84
+178,Optimized Sliding Window,42063.41,96.0,3648.17,175.36
+179,Lifetime Average,42254.09,94.8,3686.49,179.68
+179,Original Sliding Window,41348.89,92.6,3622.61,184.5
+179,Optimized Sliding Window,39851.89,88.8,2781.7,141.24
+180,Lifetime Average,39198.8,89.6,3466.78,187.74
+180,Original Sliding Window,41407.39,94.2,3648.04,180.32
+180,Optimized Sliding Window,41116.4,92.0,3086.69,146.18
+181,Lifetime Average,42132.73,94.2,3632.93,180.36
+181,Original Sliding Window,42139.67,92.8,3305.92,161.32
+181,Optimized Sliding Window,40629.62,92.8,3573.35,185.46
+182,Lifetime Average,35078.32,80.0,3222.0,222.12
+182,Original Sliding Window,38616.95,89.2,3165.55,166.72
+182,Optimized Sliding Window,41767.9,95.0,3685.36,181.52
+183,Lifetime Average,42659.2,96.0,3697.34,180.46
+183,Original Sliding Window,41731.46,93.2,3362.3,164.08
+183,Optimized Sliding Window,41953.1,91.0,2840.41,134.54
+184,Lifetime Average,41820.05,91.0,2748.22,123.88
+184,Original Sliding Window,41163.82,91.4,3179.34,154.26
+184,Optimized Sliding Window,41173.51,93.6,3658.98,184.78
+185,Lifetime Average,39960.99,88.8,2722.82,133.7
+185,Original Sliding Window,41817.41,92.6,3249.2,157.24
+185,Optimized Sliding Window,41812.56,93.2,3265.5,159.46
+186,Lifetime Average,42319.93,96.4,3714.17,180.18
+186,Original Sliding Window,42767.29,96.0,3430.17,160.98
+186,Optimized Sliding Window,42088.26,95.8,3713.76,181.14
+187,Lifetime Average,42417.54,95.6,3698.52,181.16
+187,Original Sliding Window,41535.75,92.6,3092.31,147.24
+187,Optimized Sliding Window,43083.7,97.0,3702.59,175.9
+188,Lifetime Average,32102.82,70.8,2853.67,228.24
+188,Original Sliding Window,41112.3,93.8,3612.5,183.8
+188,Optimized Sliding Window,42131.18,92.8,3333.59,161.16
+189,Lifetime Average,38906.05,85.8,2760.53,149.98
+189,Original Sliding Window,40509.79,91.0,3533.32,184.3
+189,Optimized Sliding Window,41920.89,94.2,3622.4,176.18
+190,Lifetime Average,32127.57,73.6,2947.27,229.28
+190,Original Sliding Window,40904.5,91.4,3263.97,164.08
+190,Optimized Sliding Window,42263.09,95.2,3714.22,182.58
+191,Lifetime Average,39942.86,88.0,2813.6,147.1
+191,Original Sliding Window,41759.47,92.2,2857.77,130.76
+191,Optimized Sliding Window,42270.83,94.6,3680.98,179.66
+192,Lifetime Average,31692.58,73.4,2942.63,227.5
+192,Original Sliding Window,40076.87,91.8,3449.12,180.34
+192,Optimized Sliding Window,41905.11,95.0,3563.15,170.44
+193,Lifetime Average,31861.66,71.6,2739.79,214.18
+193,Original Sliding Window,39847.22,89.2,3064.55,158.88
+193,Optimized Sliding Window,42133.86,94.4,3675.79,180.2
+194,Lifetime Average,39887.34,89.8,2675.38,127.62
+194,Original Sliding Window,39603.87,88.8,2704.74,135.42
+194,Optimized Sliding Window,41532.19,92.2,2782.84,125.44
+195,Lifetime Average,33189.56,73.2,2748.07,209.8
+195,Original Sliding Window,40826.94,89.6,2761.35,134.92
+195,Optimized Sliding Window,41669.35,91.8,2867.02,134.02
+196,Lifetime Average,33460.5,75.2,3007.79,223.04
+196,Original Sliding Window,42050.59,93.0,2800.08,126.06
+196,Optimized Sliding Window,42051.43,94.0,3366.16,160.24
+197,Lifetime Average,42061.79,94.6,3695.06,181.26
+197,Original Sliding Window,42066.8,94.6,3690.05,180.9
+197,Optimized Sliding Window,42929.3,96.6,3704.44,176.04
+198,Lifetime Average,41999.41,91.4,2779.15,127.38
+198,Original Sliding Window,42308.02,94.0,3547.87,172.74
+198,Optimized Sliding Window,42212.19,95.4,3663.58,176.06
+199,Lifetime Average,41899.49,92.4,2804.12,125.74
+199,Original Sliding Window,42543.93,93.8,3398.47,166.72
+199,Optimized Sliding Window,42162.3,93.2,2781.95,120.72
+200,Lifetime Average,42340.44,93.6,2845.29,126.58
+200,Original Sliding Window,41320.28,91.2,3129.67,154.62
+200,Optimized Sliding Window,42519.98,95.8,3671.47,175.9
+201,Lifetime Average,37300.81,84.2,3320.26,201.1
+201,Original Sliding Window,40579.85,90.2,3059.99,154.5
+201,Optimized Sliding Window,41388.06,91.8,2769.61,129.86
+202,Lifetime Average,37493.46,83.4,2675.04,159.74
+202,Original Sliding Window,40077.34,90.6,3002.35,150.02
+202,Optimized Sliding Window,42477.85,96.2,3721.51,179.22
+203,Lifetime Average,41836.76,94.4,3640.77,180.04
+203,Original Sliding Window,41218.69,92.0,3210.33,156.9
+203,Optimized Sliding Window,42006.21,95.0,3676.39,180.18
+204,Lifetime Average,39030.71,87.6,2830.63,155.78
+204,Original Sliding Window,40683.69,90.6,2785.48,134.84
+204,Optimized Sliding Window,42179.84,95.6,3648.92,176.02
+205,Lifetime Average,41444.13,93.4,3600.97,180.74
+205,Original Sliding Window,40890.69,91.8,3410.38,170.24
+205,Optimized Sliding Window,40801.95,91.0,2749.86,126.74
+206,Lifetime Average,41406.59,92.0,3135.37,149.42
+206,Original Sliding Window,40887.35,92.0,3226.1,155.84
+206,Optimized Sliding Window,42483.03,92.6,2866.91,125.64
+207,Lifetime Average,42135.84,95.0,3672.39,180.5
+207,Original Sliding Window,41124.91,90.6,2784.32,132.38
+207,Optimized Sliding Window,41823.74,93.6,3669.3,183.94
+208,Lifetime Average,31583.2,70.2,2683.27,214.36
+208,Original Sliding Window,40594.5,90.4,3541.94,186.0
+208,Optimized Sliding Window,42334.92,94.6,3700.82,180.34
+209,Lifetime Average,40720.14,92.0,3552.68,184.82
+209,Original Sliding Window,41394.39,93.4,3313.99,159.42
+209,Optimized Sliding Window,42124.85,95.4,3696.73,180.0
+210,Lifetime Average,39477.21,89.2,3460.39,191.88
+210,Original Sliding Window,40829.26,90.6,2750.67,131.94
+210,Optimized Sliding Window,41940.35,93.0,2828.26,125.54
+211,Lifetime Average,42060.1,94.6,3670.79,179.86
+211,Original Sliding Window,41655.14,92.4,3186.37,153.02
+211,Optimized Sliding Window,42637.42,96.0,3752.4,180.32
+212,Lifetime Average,41542.63,92.2,2781.55,126.64
+212,Original Sliding Window,40715.32,92.6,3574.31,184.68
+212,Optimized Sliding Window,40916.66,91.0,2816.83,136.64
+213,Lifetime Average,42179.43,91.8,2876.96,129.46
+213,Original Sliding Window,41827.53,93.4,3211.78,151.9
+213,Optimized Sliding Window,43226.05,96.4,3706.75,175.2
+214,Lifetime Average,39889.76,88.2,2714.67,134.8
+214,Original Sliding Window,41511.12,93.4,3599.47,180.6
+214,Optimized Sliding Window,41915.24,94.2,3696.33,184.64
+215,Lifetime Average,42506.51,96.0,3742.1,180.98
+215,Original Sliding Window,41772.31,93.4,3554.52,174.96
+215,Optimized Sliding Window,40616.97,90.6,2748.83,130.64
+216,Lifetime Average,30780.6,71.0,2780.9,235.9
+216,Original Sliding Window,39763.15,90.4,3176.26,163.12
+216,Optimized Sliding Window,42190.27,95.2,3716.35,179.64
+217,Lifetime Average,41729.62,92.6,3348.83,160.76
+217,Original Sliding Window,41031.37,92.8,3291.77,164.06
+217,Optimized Sliding Window,43330.71,97.0,3791.42,179.66
+218,Lifetime Average,42018.76,94.6,3674.01,180.96
+218,Original Sliding Window,41173.71,93.4,3605.37,182.2
+218,Optimized Sliding Window,41648.16,93.2,3084.94,142.08
+219,Lifetime Average,31302.17,73.2,2840.93,230.62
+219,Original Sliding Window,40413.47,90.6,3087.42,154.66
+219,Optimized Sliding Window,41745.88,92.8,2817.66,125.56
+220,Lifetime Average,41303.86,91.0,2751.88,125.78
+220,Original Sliding Window,41666.12,92.6,3167.14,151.14
+220,Optimized Sliding Window,41018.03,91.0,2727.67,125.56
+221,Lifetime Average,41270.81,93.8,3614.63,180.72
+221,Original Sliding Window,41417.49,91.6,2821.43,132.64
+221,Optimized Sliding Window,41102.8,93.8,3652.1,184.92
+222,Lifetime Average,42570.19,95.4,3688.54,179.86
+222,Original Sliding Window,41345.44,92.2,3299.94,164.14
+222,Optimized Sliding Window,42753.29,95.0,3667.32,176.88
+223,Lifetime Average,41364.94,92.0,2827.55,130.82
+223,Original Sliding Window,42174.28,94.6,3333.07,159.06
+223,Optimized Sliding Window,42734.36,96.6,3763.77,181.54
+224,Lifetime Average,42785.48,95.8,3692.72,178.3
+224,Original Sliding Window,42612.84,94.8,3424.69,160.66
+224,Optimized Sliding Window,41002.44,91.4,2776.45,125.16
+225,Lifetime Average,41402.81,92.6,3656.26,187.26
+225,Original Sliding Window,42059.35,94.4,3687.81,181.68
+225,Optimized Sliding Window,40323.78,88.8,2698.12,125.82
+226,Lifetime Average,41617.5,94.0,3626.04,179.14
+226,Original Sliding Window,41631.17,92.6,3295.9,160.88
+226,Optimized Sliding Window,42118.16,93.8,2835.45,124.8
+227,Lifetime Average,29279.57,67.2,2727.7,243.88
+227,Original Sliding Window,38559.25,86.4,2741.08,149.24
+227,Optimized Sliding Window,42403.46,96.4,3732.07,179.9
+228,Lifetime Average,41396.88,93.8,3608.71,178.5
+228,Original Sliding Window,41904.97,93.2,3313.04,158.34
+228,Optimized Sliding Window,40809.04,92.0,3597.63,184.9
+229,Lifetime Average,40313.73,89.6,2736.11,127.26
+229,Original Sliding Window,42185.6,93.4,3678.65,184.5
+229,Optimized Sliding Window,41550.18,93.0,3329.14,162.78

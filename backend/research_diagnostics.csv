@@ -1,0 +1,3501 @@
+algorithm,scenario,seed,profit_difference,fee_difference,approval_difference,latency_difference
+Lifetime Average,stable,230,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,230,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,230,0.0,0.0,0.0,0.0
+Lifetime Average,stable,231,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,231,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,231,0.0,0.0,0.0,0.0
+Lifetime Average,stable,232,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,232,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,232,0.0,0.0,0.0,0.0
+Lifetime Average,stable,233,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,233,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,233,0.0,0.0,0.0,0.0
+Lifetime Average,stable,234,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,234,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,234,0.0,0.0,0.0,0.0
+Lifetime Average,stable,235,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,235,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,235,0.01,0.01,0.0,0.0
+Lifetime Average,stable,236,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,236,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,236,0.0,0.0,0.0,0.0
+Lifetime Average,stable,237,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,237,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,237,0.0,0.0,0.0,0.0
+Lifetime Average,stable,238,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,238,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,238,0.01,0.01,0.0,0.0
+Lifetime Average,stable,239,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,239,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,239,0.01,0.01,0.0,0.0
+Lifetime Average,stable,240,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,240,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,240,0.0,0.0,0.0,0.0
+Lifetime Average,stable,241,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,241,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,241,0.0,0.0,0.0,0.0
+Lifetime Average,stable,242,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,242,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,242,0.0,0.0,0.0,0.0
+Lifetime Average,stable,243,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,243,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,243,0.0,0.0,0.0,0.0
+Lifetime Average,stable,244,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,244,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,244,0.0,0.0,0.0,0.0
+Lifetime Average,stable,245,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,245,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,245,0.0,0.0,0.0,0.0
+Lifetime Average,stable,246,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,246,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,246,0.0,0.0,0.0,0.0
+Lifetime Average,stable,247,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,247,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,247,0.0,0.0,0.0,0.0
+Lifetime Average,stable,248,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,248,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,248,0.01,0.01,0.0,0.0
+Lifetime Average,stable,249,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,249,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,249,0.0,0.0,0.0,0.0
+Lifetime Average,stable,250,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,250,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,250,0.0,0.0,0.0,0.0
+Lifetime Average,stable,251,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,251,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,251,0.0,0.0,0.0,0.0
+Lifetime Average,stable,252,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,252,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,252,0.0,0.0,0.0,0.0
+Lifetime Average,stable,253,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,253,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,253,0.0,0.0,0.0,0.0
+Lifetime Average,stable,254,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,254,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,254,0.0,0.0,0.0,0.0
+Lifetime Average,stable,255,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,255,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,255,0.0,0.0,0.0,0.0
+Lifetime Average,stable,256,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,256,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,256,0.0,0.0,0.0,0.0
+Lifetime Average,stable,257,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,257,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,257,0.0,0.0,0.0,0.0
+Lifetime Average,stable,258,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,258,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,258,0.0,0.0,0.0,0.0
+Lifetime Average,stable,259,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,259,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,259,0.0,0.0,0.0,0.0
+Lifetime Average,stable,260,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,260,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,260,0.0,0.0,0.0,0.0
+Lifetime Average,stable,261,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,261,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,261,0.0,0.0,0.0,0.0
+Lifetime Average,stable,262,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,262,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,262,0.0,0.0,0.0,0.0
+Lifetime Average,stable,263,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,263,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,263,0.0,0.0,0.0,0.0
+Lifetime Average,stable,264,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,264,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,264,0.0,0.0,0.0,0.0
+Lifetime Average,stable,265,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,265,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,265,0.0,0.0,0.0,0.0
+Lifetime Average,stable,266,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,266,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,266,0.0,0.0,0.0,0.0
+Lifetime Average,stable,267,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,267,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,267,0.0,0.0,0.0,0.0
+Lifetime Average,stable,268,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,268,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,268,0.0,0.0,0.0,0.0
+Lifetime Average,stable,269,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,269,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,269,0.0,0.0,0.0,0.0
+Lifetime Average,stable,270,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,270,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,270,0.0,0.0,0.0,0.0
+Lifetime Average,stable,271,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,271,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,271,0.0,0.0,0.0,0.0
+Lifetime Average,stable,272,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,272,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,272,0.0,0.0,0.0,0.0
+Lifetime Average,stable,273,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,273,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,273,0.0,0.0,0.0,0.0
+Lifetime Average,stable,274,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,274,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,274,0.0,0.0,0.0,0.0
+Lifetime Average,stable,275,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,275,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,275,0.0,0.0,0.0,0.0
+Lifetime Average,stable,276,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,276,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,276,0.0,0.0,0.0,0.0
+Lifetime Average,stable,277,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,277,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,277,0.0,0.0,0.0,0.0
+Lifetime Average,stable,278,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,278,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,278,0.0,0.0,0.0,0.0
+Lifetime Average,stable,279,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,279,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,279,0.0,0.0,0.0,0.0
+Lifetime Average,stable,280,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,280,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,280,0.0,0.0,0.0,0.0
+Lifetime Average,stable,281,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,281,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,281,0.0,0.0,0.0,0.0
+Lifetime Average,stable,282,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,282,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,282,0.0,0.0,0.0,0.0
+Lifetime Average,stable,283,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,283,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,283,0.0,0.0,0.0,0.0
+Lifetime Average,stable,284,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,284,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,284,0.0,0.0,0.0,0.0
+Lifetime Average,stable,285,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,285,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,285,0.0,0.0,0.0,0.0
+Lifetime Average,stable,286,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,286,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,286,0.01,0.01,0.0,0.0
+Lifetime Average,stable,287,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,287,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,287,0.0,0.0,0.0,0.0
+Lifetime Average,stable,288,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,288,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,288,0.0,0.0,0.0,0.0
+Lifetime Average,stable,289,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,289,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,289,0.0,0.0,0.0,0.0
+Lifetime Average,stable,290,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,290,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,290,0.01,0.01,0.0,0.0
+Lifetime Average,stable,291,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,291,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,291,0.0,0.0,0.0,0.0
+Lifetime Average,stable,292,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,292,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,292,0.0,0.0,0.0,0.0
+Lifetime Average,stable,293,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,293,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,293,0.0,0.0,0.0,0.0
+Lifetime Average,stable,294,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,294,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,294,0.0,0.0,0.0,0.0
+Lifetime Average,stable,295,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,295,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,295,0.01,0.01,0.0,0.0
+Lifetime Average,stable,296,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,296,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,296,0.0,0.0,0.0,0.0
+Lifetime Average,stable,297,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,297,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,297,0.0,0.0,0.0,0.0
+Lifetime Average,stable,298,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,298,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,298,0.0,0.0,0.0,0.0
+Lifetime Average,stable,299,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,299,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,299,0.01,0.01,0.0,0.0
+Lifetime Average,stable,300,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,300,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,300,0.01,0.01,0.0,0.0
+Lifetime Average,stable,301,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,301,199.67,71.21,0.1,5.06
+Optimized Sliding Window,stable,301,0.0,0.0,0.0,0.0
+Lifetime Average,stable,302,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,302,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,302,0.0,0.0,0.0,0.0
+Lifetime Average,stable,303,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,303,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,303,0.01,0.01,0.0,0.0
+Lifetime Average,stable,304,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,304,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,304,0.0,0.0,0.0,0.0
+Lifetime Average,stable,305,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,305,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,305,0.0,0.0,0.0,0.0
+Lifetime Average,stable,306,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,306,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,306,0.0,0.0,0.0,0.0
+Lifetime Average,stable,307,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,307,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,307,0.0,0.0,0.0,0.0
+Lifetime Average,stable,308,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,308,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,308,0.0,0.0,0.0,0.0
+Lifetime Average,stable,309,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,309,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,309,0.0,0.0,0.0,0.0
+Lifetime Average,stable,310,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,310,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,310,0.0,0.0,0.0,0.0
+Lifetime Average,stable,311,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,311,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,311,0.0,0.0,0.0,0.0
+Lifetime Average,stable,312,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,312,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,312,0.0,0.0,0.0,0.0
+Lifetime Average,stable,313,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,313,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,313,0.0,0.0,0.0,0.0
+Lifetime Average,stable,314,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,314,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,314,0.0,0.0,0.0,0.0
+Lifetime Average,stable,315,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,315,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,315,0.01,0.01,0.0,0.0
+Lifetime Average,stable,316,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,316,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,316,0.0,0.0,0.0,0.0
+Lifetime Average,stable,317,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,317,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,317,0.01,0.01,0.0,0.0
+Lifetime Average,stable,318,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,318,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,318,0.0,0.0,0.0,0.0
+Lifetime Average,stable,319,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,319,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,319,0.0,0.0,0.0,0.0
+Lifetime Average,stable,320,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,320,0.01,0.01,0.0,0.0
+Optimized Sliding Window,stable,320,0.0,0.0,0.0,0.0
+Lifetime Average,stable,321,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,321,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,321,0.0,0.0,0.0,0.0
+Lifetime Average,stable,322,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,322,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,322,0.0,0.0,0.0,0.0
+Lifetime Average,stable,323,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,323,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,323,0.0,0.0,0.0,0.0
+Lifetime Average,stable,324,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,324,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,324,0.0,0.0,0.0,0.0
+Lifetime Average,stable,325,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,325,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,325,0.01,0.01,0.0,0.0
+Lifetime Average,stable,326,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,326,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,326,0.0,0.0,0.0,0.0
+Lifetime Average,stable,327,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,327,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,327,0.0,0.0,0.0,0.0
+Lifetime Average,stable,328,0.0,0.0,0.0,0.0
+Original Sliding Window,stable,328,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,328,0.0,0.0,0.0,0.0
+Lifetime Average,stable,329,0.01,0.01,0.0,0.0
+Original Sliding Window,stable,329,0.0,0.0,0.0,0.0
+Optimized Sliding Window,stable,329,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,230,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,230,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,230,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,231,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,231,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,231,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,232,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,232,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,232,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,233,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,233,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,233,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,234,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,234,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,234,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,235,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,235,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,235,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,236,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,236,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,236,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,237,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,237,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,237,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,238,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,238,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,238,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,239,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,239,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,239,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,240,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,240,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,240,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,241,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,241,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,241,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,242,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,242,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,242,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,243,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,243,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,243,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,244,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,244,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,244,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,245,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,245,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,245,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,246,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,246,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,246,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,247,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,247,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,247,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,248,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,248,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,248,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,249,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,249,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,249,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,250,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,250,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,250,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,251,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,251,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,251,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,252,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,252,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,252,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,253,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,253,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,253,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,254,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,254,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,254,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,255,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,255,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,255,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,256,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,256,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,256,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,257,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,257,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,257,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,258,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,258,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,258,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,259,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,259,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,259,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,260,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,260,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,260,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,261,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,261,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,261,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,262,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,262,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,262,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,263,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,263,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,263,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,264,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,264,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,264,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,265,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,265,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,265,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,266,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,266,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,266,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,267,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,267,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,267,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,268,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,268,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,268,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,269,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,269,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,269,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,270,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,270,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,270,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,271,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,271,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,271,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,272,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,272,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,272,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,273,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,273,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,273,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,274,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,274,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,274,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,275,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,275,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,275,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,276,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,276,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,276,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,277,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,277,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,277,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,278,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,278,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,278,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,279,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,279,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,279,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,280,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,280,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,280,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,281,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,281,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,281,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,282,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,282,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,282,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,283,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,283,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,283,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,284,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,284,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,284,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,285,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,285,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,285,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,286,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,286,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,286,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,287,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,287,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,287,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,288,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,288,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,288,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,289,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,289,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,289,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,290,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,290,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,290,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,291,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,291,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,291,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,292,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,292,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,292,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,293,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,293,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,293,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,294,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,294,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,294,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,295,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,295,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,295,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,296,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,296,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,296,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,297,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,297,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,297,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,298,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,298,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,298,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,299,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,299,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,299,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,300,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,300,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,300,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,301,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,301,430.71,3.31,0.3,1.2
+Optimized Sliding Window,permanent_disruption,301,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,302,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,302,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,302,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,303,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,303,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,303,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,304,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,304,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,304,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,305,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,305,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,305,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,306,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,306,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,306,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,307,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,307,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,307,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,308,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,308,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,308,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,309,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,309,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,309,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,310,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,310,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,310,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,311,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,311,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,311,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,312,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,312,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,312,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,313,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,313,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,313,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,314,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,314,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,314,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,315,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,315,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,315,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,316,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,316,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,316,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,317,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,317,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,317,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,318,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,318,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,318,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,319,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,319,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,319,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,320,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,320,0.01,0.01,0.0,0.0
+Optimized Sliding Window,permanent_disruption,320,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,321,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,321,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,321,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,322,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,322,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,322,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,323,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,323,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,323,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,324,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,324,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,324,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,325,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,325,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,325,0.01,0.01,0.0,0.0
+Lifetime Average,permanent_disruption,326,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,326,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,326,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,327,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,327,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,327,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,328,0.0,0.0,0.0,0.0
+Original Sliding Window,permanent_disruption,328,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,328,0.0,0.0,0.0,0.0
+Lifetime Average,permanent_disruption,329,0.01,0.01,0.0,0.0
+Original Sliding Window,permanent_disruption,329,0.0,0.0,0.0,0.0
+Optimized Sliding Window,permanent_disruption,329,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,230,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,230,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,230,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,231,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,231,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,231,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,232,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,232,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,232,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,233,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,233,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,233,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,234,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,234,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,234,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,235,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,235,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,235,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,236,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,236,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,236,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,237,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,237,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,237,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,238,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,238,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,238,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,239,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,239,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,239,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,240,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,240,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,240,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,241,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,241,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,241,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,242,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,242,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,242,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,243,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,243,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,243,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,244,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,244,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,244,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,245,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,245,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,245,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,246,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,246,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,246,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,247,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,247,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,247,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,248,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,248,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,248,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,249,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,249,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,249,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,250,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,250,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,250,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,251,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,251,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,251,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,252,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,252,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,252,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,253,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,253,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,253,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,254,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,254,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,254,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,255,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,255,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,255,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,256,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,256,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,256,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,257,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,257,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,257,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,258,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,258,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,258,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,259,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,259,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,259,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,260,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,260,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,260,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,261,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,261,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,261,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,262,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,262,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,262,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,263,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,263,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,263,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,264,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,264,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,264,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,265,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,265,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,265,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,266,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,266,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,266,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,267,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,267,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,267,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,268,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,268,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,268,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,269,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,269,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,269,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,270,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,270,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,270,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,271,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,271,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,271,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,272,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,272,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,272,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,273,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,273,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,273,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,274,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,274,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,274,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,275,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,275,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,275,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,276,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,276,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,276,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,277,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,277,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,277,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,278,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,278,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,278,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,279,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,279,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,279,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,280,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,280,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,280,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,281,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,281,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,281,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,282,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,282,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,282,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,283,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,283,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,283,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,284,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,284,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,284,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,285,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,285,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,285,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,286,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,286,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,286,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,287,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,287,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,287,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,288,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,288,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,288,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,289,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,289,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,289,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,290,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,290,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,290,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,291,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,291,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,291,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,292,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,292,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,292,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,293,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,293,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,293,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,294,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,294,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,294,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,295,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,295,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,295,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,296,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,296,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,296,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,297,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,297,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,297,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,298,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,298,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,298,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,299,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,299,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,299,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,300,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,300,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,300,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,301,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,301,63.74,4.49,0.1,0.24
+Optimized Sliding Window,temporary_disruption,301,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,302,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,302,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,302,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,303,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,303,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,303,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,304,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,304,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,304,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,305,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,305,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,305,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,306,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,306,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,306,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,307,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,307,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,307,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,308,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,308,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,308,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,309,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,309,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,309,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,310,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,310,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,310,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,311,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,311,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,311,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,312,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,312,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,312,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,313,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,313,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,313,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,314,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,314,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,314,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,315,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,315,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,315,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,316,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,316,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,316,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,317,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,317,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,317,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,318,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,318,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,318,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,319,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,319,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,319,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,320,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,320,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,320,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,321,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,321,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,321,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,322,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,322,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,322,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,323,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,323,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,323,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,324,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,324,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,324,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,325,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,325,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,325,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,326,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,326,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,326,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,327,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,327,0.01,0.01,0.0,0.0
+Optimized Sliding Window,temporary_disruption,327,0.01,0.01,0.0,0.0
+Lifetime Average,temporary_disruption,328,0.0,0.0,0.0,0.0
+Original Sliding Window,temporary_disruption,328,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,328,0.0,0.0,0.0,0.0
+Lifetime Average,temporary_disruption,329,0.01,0.01,0.0,0.0
+Original Sliding Window,temporary_disruption,329,0.0,0.0,0.0,0.0
+Optimized Sliding Window,temporary_disruption,329,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,230,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,230,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,230,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,231,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,231,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,231,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,232,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,232,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,232,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,233,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,233,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,233,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,234,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,234,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,234,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,235,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,235,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,235,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,236,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,236,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,236,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,237,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,237,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,237,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,238,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,238,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,238,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,239,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,239,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,239,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,240,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,240,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,240,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,241,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,241,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,241,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,242,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,242,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,242,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,243,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,243,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,243,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,244,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,244,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,244,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,245,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,245,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,245,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,246,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,246,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,246,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,247,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,247,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,247,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,248,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,248,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,248,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,249,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,249,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,249,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,250,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,250,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,250,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,251,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,251,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,251,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,252,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,252,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,252,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,253,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,253,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,253,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,254,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,254,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,254,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,255,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,255,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,255,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,256,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,256,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,256,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,257,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,257,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,257,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,258,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,258,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,258,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,259,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,259,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,259,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,260,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,260,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,260,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,261,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,261,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,261,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,262,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,262,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,262,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,263,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,263,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,263,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,264,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,264,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,264,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,265,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,265,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,265,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,266,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,266,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,266,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,267,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,267,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,267,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,268,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,268,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,268,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,269,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,269,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,269,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,270,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,270,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,270,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,271,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,271,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,271,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,272,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,272,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,272,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,273,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,273,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,273,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,274,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,274,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,274,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,275,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,275,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,275,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,276,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,276,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,276,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,277,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,277,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,277,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,278,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,278,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,278,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,279,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,279,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,279,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,280,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,280,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,280,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,281,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,281,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,281,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,282,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,282,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,282,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,283,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,283,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,283,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,284,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,284,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,284,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,285,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,285,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,285,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,286,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,286,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,286,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,287,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,287,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,287,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,288,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,288,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,288,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,289,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,289,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,289,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,290,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,290,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,290,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,291,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,291,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,291,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,292,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,292,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,292,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,293,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,293,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,293,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,294,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,294,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,294,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,295,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,295,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,295,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,296,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,296,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,296,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,297,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,297,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,297,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,298,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,298,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,298,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,299,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,299,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,299,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,300,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,300,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,300,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,301,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,301,65.34,2.89,0.1,0.17
+Optimized Sliding Window,gradual_degradation,301,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,302,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,302,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,302,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,303,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,303,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,303,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,304,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,304,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,304,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,305,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,305,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,305,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,306,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,306,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,306,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,307,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,307,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,307,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,308,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,308,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,308,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,309,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,309,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,309,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,310,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,310,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,310,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,311,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,311,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,311,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,312,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,312,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,312,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,313,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,313,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,313,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,314,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,314,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,314,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,315,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,315,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,315,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,316,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,316,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,316,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,317,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,317,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,317,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,318,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,318,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,318,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,319,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,319,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,319,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,320,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,320,0.01,0.01,0.0,0.0
+Optimized Sliding Window,gradual_degradation,320,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,321,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,321,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,321,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,322,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,322,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,322,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,323,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,323,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,323,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,324,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,324,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,324,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,325,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,325,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,325,0.01,0.01,0.0,0.0
+Lifetime Average,gradual_degradation,326,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,326,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,326,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,327,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,327,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,327,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,328,0.0,0.0,0.0,0.0
+Original Sliding Window,gradual_degradation,328,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,328,0.0,0.0,0.0,0.0
+Lifetime Average,gradual_degradation,329,0.01,0.01,0.0,0.0
+Original Sliding Window,gradual_degradation,329,0.0,0.0,0.0,0.0
+Optimized Sliding Window,gradual_degradation,329,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,230,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,230,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,230,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,231,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,231,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,231,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,232,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,232,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,232,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,233,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,233,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,233,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,234,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,234,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,234,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,235,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,235,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,235,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,236,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,236,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,236,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,237,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,237,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,237,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,238,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,238,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,238,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,239,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,239,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,239,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,240,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,240,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,240,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,241,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,241,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,241,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,242,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,242,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,242,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,243,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,243,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,243,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,244,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,244,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,244,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,245,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,245,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,245,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,246,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,246,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,246,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,247,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,247,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,247,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,248,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,248,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,248,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,249,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,249,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,249,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,250,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,250,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,250,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,251,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,251,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,251,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,252,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,252,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,252,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,253,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,253,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,253,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,254,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,254,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,254,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,255,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,255,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,255,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,256,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,256,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,256,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,257,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,257,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,257,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,258,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,258,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,258,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,259,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,259,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,259,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,260,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,260,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,260,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,261,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,261,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,261,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,262,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,262,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,262,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,263,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,263,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,263,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,264,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,264,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,264,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,265,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,265,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,265,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,266,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,266,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,266,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,267,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,267,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,267,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,268,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,268,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,268,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,269,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,269,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,269,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,270,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,270,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,270,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,271,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,271,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,271,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,272,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,272,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,272,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,273,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,273,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,273,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,274,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,274,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,274,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,275,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,275,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,275,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,276,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,276,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,276,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,277,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,277,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,277,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,278,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,278,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,278,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,279,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,279,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,279,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,280,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,280,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,280,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,281,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,281,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,281,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,282,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,282,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,282,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,283,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,283,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,283,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,284,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,284,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,284,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,285,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,285,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,285,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,286,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,286,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,286,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,287,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,287,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,287,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,288,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,288,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,288,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,289,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,289,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,289,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,290,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,290,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,290,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,291,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,291,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,291,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,292,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,292,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,292,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,293,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,293,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,293,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,294,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,294,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,294,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,295,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,295,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,295,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,296,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,296,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,296,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,297,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,297,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,297,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,298,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,298,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,298,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,299,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,299,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,299,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,300,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,300,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,300,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,301,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,301,160.85,2.44,0.1,0.72
+Optimized Sliding Window,recurring_disruptions,301,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,302,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,302,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,302,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,303,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,303,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,303,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,304,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,304,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,304,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,305,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,305,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,305,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,306,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,306,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,306,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,307,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,307,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,307,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,308,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,308,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,308,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,309,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,309,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,309,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,310,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,310,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,310,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,311,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,311,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,311,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,312,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,312,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,312,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,313,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,313,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,313,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,314,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,314,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,314,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,315,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,315,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,315,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,316,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,316,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,316,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,317,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,317,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,317,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,318,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,318,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,318,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,319,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,319,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,319,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,320,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,320,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,320,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,321,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,321,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,321,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,322,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,322,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,322,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,323,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,323,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,323,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,324,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,324,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,324,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,325,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,325,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,325,0.01,0.01,0.0,0.0
+Lifetime Average,recurring_disruptions,326,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,326,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,326,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,327,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,327,0.01,0.01,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,327,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,328,0.0,0.0,0.0,0.0
+Original Sliding Window,recurring_disruptions,328,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,328,0.0,0.0,0.0,0.0
+Lifetime Average,recurring_disruptions,329,0.01,0.01,0.0,0.0
+Original Sliding Window,recurring_disruptions,329,0.0,0.0,0.0,0.0
+Optimized Sliding Window,recurring_disruptions,329,0.0,0.0,0.0,0.0
+Random,stable,230,0.0,0.0,0.0,0.0
+Lowest Cost,stable,230,0.01,0.01,0.0,0.0
+Highest Approval,stable,230,0.0,0.0,0.0,0.0
+Expected Value,stable,230,0.0,0.0,0.0,0.0
+Random,stable,231,0.01,0.01,0.0,0.0
+Lowest Cost,stable,231,0.01,0.01,0.0,0.0
+Highest Approval,stable,231,0.0,0.0,0.0,0.0
+Expected Value,stable,231,0.0,0.0,0.0,0.0
+Random,stable,232,0.01,0.01,0.0,0.0
+Lowest Cost,stable,232,0.01,0.01,0.0,0.0
+Highest Approval,stable,232,0.0,0.0,0.0,0.0
+Expected Value,stable,232,0.0,0.0,0.0,0.0
+Random,stable,233,0.0,0.0,0.0,0.0
+Lowest Cost,stable,233,0.01,0.01,0.0,0.0
+Highest Approval,stable,233,0.0,0.0,0.0,0.0
+Expected Value,stable,233,0.0,0.0,0.0,0.0
+Random,stable,234,0.01,0.01,0.0,0.0
+Lowest Cost,stable,234,0.01,0.01,0.0,0.0
+Highest Approval,stable,234,0.0,0.0,0.0,0.0
+Expected Value,stable,234,0.0,0.0,0.0,0.0
+Random,stable,235,0.01,0.01,0.0,0.0
+Lowest Cost,stable,235,0.01,0.01,0.0,0.0
+Highest Approval,stable,235,0.0,0.0,0.0,0.0
+Expected Value,stable,235,0.0,0.0,0.0,0.0
+Random,stable,236,0.0,0.0,0.0,0.0
+Lowest Cost,stable,236,0.01,0.01,0.0,0.0
+Highest Approval,stable,236,0.0,0.0,0.0,0.0
+Expected Value,stable,236,0.0,0.0,0.0,0.0
+Random,stable,237,0.0,0.0,0.0,0.0
+Lowest Cost,stable,237,0.0,0.0,0.0,0.0
+Highest Approval,stable,237,0.0,0.0,0.0,0.0
+Expected Value,stable,237,0.0,0.0,0.0,0.0
+Random,stable,238,0.0,0.0,0.0,0.0
+Lowest Cost,stable,238,0.01,0.01,0.0,0.0
+Highest Approval,stable,238,0.0,0.0,0.0,0.0
+Expected Value,stable,238,0.0,0.0,0.0,0.0
+Random,stable,239,0.01,0.01,0.0,0.0
+Lowest Cost,stable,239,0.01,0.01,0.0,0.0
+Highest Approval,stable,239,0.0,0.0,0.0,0.0
+Expected Value,stable,239,0.0,0.0,0.0,0.0
+Random,stable,240,0.01,0.01,0.0,0.0
+Lowest Cost,stable,240,0.01,0.01,0.0,0.0
+Highest Approval,stable,240,0.0,0.0,0.0,0.0
+Expected Value,stable,240,0.0,0.0,0.0,0.0
+Random,stable,241,0.0,0.0,0.0,0.0
+Lowest Cost,stable,241,0.01,0.01,0.0,0.0
+Highest Approval,stable,241,0.0,0.0,0.0,0.0
+Expected Value,stable,241,0.0,0.0,0.0,0.0
+Random,stable,242,0.0,0.0,0.0,0.0
+Lowest Cost,stable,242,0.01,0.01,0.0,0.0
+Highest Approval,stable,242,0.0,0.0,0.0,0.0
+Expected Value,stable,242,0.0,0.0,0.0,0.0
+Random,stable,243,0.01,0.01,0.0,0.0
+Lowest Cost,stable,243,0.01,0.01,0.0,0.0
+Highest Approval,stable,243,0.0,0.0,0.0,0.0
+Expected Value,stable,243,0.0,0.0,0.0,0.0
+Random,stable,244,0.01,0.01,0.0,0.0
+Lowest Cost,stable,244,0.01,0.01,0.0,0.0
+Highest Approval,stable,244,0.0,0.0,0.0,0.0
+Expected Value,stable,244,0.0,0.0,0.0,0.0
+Random,stable,245,0.0,0.0,0.0,0.0
+Lowest Cost,stable,245,0.01,0.01,0.0,0.0
+Highest Approval,stable,245,0.0,0.0,0.0,0.0
+Expected Value,stable,245,0.0,0.0,0.0,0.0
+Random,stable,246,0.0,0.0,0.0,0.0
+Lowest Cost,stable,246,0.01,0.01,0.0,0.0
+Highest Approval,stable,246,0.0,0.0,0.0,0.0
+Expected Value,stable,246,0.0,0.0,0.0,0.0
+Random,stable,247,0.0,0.0,0.0,0.0
+Lowest Cost,stable,247,0.01,0.01,0.0,0.0
+Highest Approval,stable,247,0.0,0.0,0.0,0.0
+Expected Value,stable,247,0.0,0.0,0.0,0.0
+Random,stable,248,0.01,0.01,0.0,0.0
+Lowest Cost,stable,248,0.01,0.01,0.0,0.0
+Highest Approval,stable,248,0.0,0.0,0.0,0.0
+Expected Value,stable,248,0.0,0.0,0.0,0.0
+Random,stable,249,0.0,0.0,0.0,0.0
+Lowest Cost,stable,249,0.0,0.0,0.0,0.0
+Highest Approval,stable,249,0.0,0.0,0.0,0.0
+Expected Value,stable,249,0.0,0.0,0.0,0.0
+Random,stable,250,0.0,0.0,0.0,0.0
+Lowest Cost,stable,250,0.01,0.01,0.0,0.0
+Highest Approval,stable,250,0.0,0.0,0.0,0.0
+Expected Value,stable,250,0.0,0.0,0.0,0.0
+Random,stable,251,0.0,0.0,0.0,0.0
+Lowest Cost,stable,251,0.01,0.01,0.0,0.0
+Highest Approval,stable,251,0.0,0.0,0.0,0.0
+Expected Value,stable,251,0.0,0.0,0.0,0.0
+Random,stable,252,0.01,0.01,0.0,0.0
+Lowest Cost,stable,252,0.01,0.01,0.0,0.0
+Highest Approval,stable,252,0.0,0.0,0.0,0.0
+Expected Value,stable,252,0.0,0.0,0.0,0.0
+Random,stable,253,0.0,0.0,0.0,0.0
+Lowest Cost,stable,253,0.01,0.01,0.0,0.0
+Highest Approval,stable,253,0.0,0.0,0.0,0.0
+Expected Value,stable,253,0.0,0.0,0.0,0.0
+Random,stable,254,0.0,0.0,0.0,0.0
+Lowest Cost,stable,254,0.01,0.01,0.0,0.0
+Highest Approval,stable,254,0.0,0.0,0.0,0.0
+Expected Value,stable,254,0.0,0.0,0.0,0.0
+Random,stable,255,0.0,0.0,0.0,0.0
+Lowest Cost,stable,255,0.0,0.0,0.0,0.0
+Highest Approval,stable,255,0.0,0.0,0.0,0.0
+Expected Value,stable,255,0.0,0.0,0.0,0.0
+Random,stable,256,0.01,0.01,0.0,0.0
+Lowest Cost,stable,256,0.01,0.01,0.0,0.0
+Highest Approval,stable,256,0.0,0.0,0.0,0.0
+Expected Value,stable,256,0.0,0.0,0.0,0.0
+Random,stable,257,0.0,0.0,0.0,0.0
+Lowest Cost,stable,257,0.01,0.01,0.0,0.0
+Highest Approval,stable,257,0.0,0.0,0.0,0.0
+Expected Value,stable,257,0.0,0.0,0.0,0.0
+Random,stable,258,0.0,0.0,0.0,0.0
+Lowest Cost,stable,258,0.0,0.0,0.0,0.0
+Highest Approval,stable,258,0.0,0.0,0.0,0.0
+Expected Value,stable,258,0.0,0.0,0.0,0.0
+Random,stable,259,0.01,0.01,0.0,0.0
+Lowest Cost,stable,259,0.01,0.01,0.0,0.0
+Highest Approval,stable,259,0.0,0.0,0.0,0.0
+Expected Value,stable,259,0.0,0.0,0.0,0.0
+Random,stable,260,0.01,0.01,0.0,0.0
+Lowest Cost,stable,260,0.01,0.01,0.0,0.0
+Highest Approval,stable,260,0.0,0.0,0.0,0.0
+Expected Value,stable,260,0.0,0.0,0.0,0.0
+Random,stable,261,0.0,0.0,0.0,0.0
+Lowest Cost,stable,261,0.01,0.01,0.0,0.0
+Highest Approval,stable,261,0.0,0.0,0.0,0.0
+Expected Value,stable,261,0.0,0.0,0.0,0.0
+Random,stable,262,0.0,0.0,0.0,0.0
+Lowest Cost,stable,262,0.01,0.01,0.0,0.0
+Highest Approval,stable,262,0.0,0.0,0.0,0.0
+Expected Value,stable,262,0.0,0.0,0.0,0.0
+Random,stable,263,0.0,0.0,0.0,0.0
+Lowest Cost,stable,263,0.01,0.01,0.0,0.0
+Highest Approval,stable,263,0.0,0.0,0.0,0.0
+Expected Value,stable,263,0.0,0.0,0.0,0.0
+Random,stable,264,0.0,0.0,0.0,0.0
+Lowest Cost,stable,264,0.01,0.01,0.0,0.0
+Highest Approval,stable,264,0.0,0.0,0.0,0.0
+Expected Value,stable,264,0.0,0.0,0.0,0.0
+Random,stable,265,0.01,0.01,0.0,0.0
+Lowest Cost,stable,265,0.01,0.01,0.0,0.0
+Highest Approval,stable,265,0.0,0.0,0.0,0.0
+Expected Value,stable,265,0.0,0.0,0.0,0.0
+Random,stable,266,0.0,0.0,0.0,0.0
+Lowest Cost,stable,266,0.01,0.01,0.0,0.0
+Highest Approval,stable,266,0.0,0.0,0.0,0.0
+Expected Value,stable,266,0.0,0.0,0.0,0.0
+Random,stable,267,0.0,0.0,0.0,0.0
+Lowest Cost,stable,267,0.01,0.01,0.0,0.0
+Highest Approval,stable,267,0.0,0.0,0.0,0.0
+Expected Value,stable,267,0.0,0.0,0.0,0.0
+Random,stable,268,0.0,0.0,0.0,0.0
+Lowest Cost,stable,268,0.01,0.01,0.0,0.0
+Highest Approval,stable,268,0.0,0.0,0.0,0.0
+Expected Value,stable,268,0.0,0.0,0.0,0.0
+Random,stable,269,0.01,0.01,0.0,0.0
+Lowest Cost,stable,269,0.01,0.01,0.0,0.0
+Highest Approval,stable,269,0.0,0.0,0.0,0.0
+Expected Value,stable,269,0.0,0.0,0.0,0.0
+Random,stable,270,0.0,0.0,0.0,0.0
+Lowest Cost,stable,270,0.01,0.01,0.0,0.0
+Highest Approval,stable,270,0.0,0.0,0.0,0.0
+Expected Value,stable,270,0.0,0.0,0.0,0.0
+Random,stable,271,0.01,0.01,0.0,0.0
+Lowest Cost,stable,271,0.01,0.01,0.0,0.0
+Highest Approval,stable,271,0.0,0.0,0.0,0.0
+Expected Value,stable,271,0.0,0.0,0.0,0.0
+Random,stable,272,0.0,0.0,0.0,0.0
+Lowest Cost,stable,272,0.01,0.01,0.0,0.0
+Highest Approval,stable,272,0.0,0.0,0.0,0.0
+Expected Value,stable,272,0.0,0.0,0.0,0.0
+Random,stable,273,0.0,0.0,0.0,0.0
+Lowest Cost,stable,273,0.0,0.0,0.0,0.0
+Highest Approval,stable,273,0.0,0.0,0.0,0.0
+Expected Value,stable,273,0.0,0.0,0.0,0.0
+Random,stable,274,0.0,0.0,0.0,0.0
+Lowest Cost,stable,274,0.01,0.01,0.0,0.0
+Highest Approval,stable,274,0.0,0.0,0.0,0.0
+Expected Value,stable,274,0.0,0.0,0.0,0.0
+Random,stable,275,0.0,0.0,0.0,0.0
+Lowest Cost,stable,275,0.01,0.01,0.0,0.0
+Highest Approval,stable,275,0.0,0.0,0.0,0.0
+Expected Value,stable,275,0.0,0.0,0.0,0.0
+Random,stable,276,0.0,0.0,0.0,0.0
+Lowest Cost,stable,276,0.0,0.0,0.0,0.0
+Highest Approval,stable,276,0.0,0.0,0.0,0.0
+Expected Value,stable,276,0.0,0.0,0.0,0.0
+Random,stable,277,0.0,0.0,0.0,0.0
+Lowest Cost,stable,277,0.01,0.01,0.0,0.0
+Highest Approval,stable,277,0.0,0.0,0.0,0.0
+Expected Value,stable,277,0.0,0.0,0.0,0.0
+Random,stable,278,0.0,0.0,0.0,0.0
+Lowest Cost,stable,278,0.0,0.0,0.0,0.0
+Highest Approval,stable,278,0.0,0.0,0.0,0.0
+Expected Value,stable,278,0.0,0.0,0.0,0.0
+Random,stable,279,0.01,0.01,0.0,0.0
+Lowest Cost,stable,279,0.01,0.01,0.0,0.0
+Highest Approval,stable,279,0.0,0.0,0.0,0.0
+Expected Value,stable,279,0.0,0.0,0.0,0.0
+Random,stable,280,0.0,0.0,0.0,0.0
+Lowest Cost,stable,280,0.01,0.01,0.0,0.0
+Highest Approval,stable,280,0.0,0.0,0.0,0.0
+Expected Value,stable,280,0.0,0.0,0.0,0.0
+Random,stable,281,0.01,0.01,0.0,0.0
+Lowest Cost,stable,281,0.01,0.01,0.0,0.0
+Highest Approval,stable,281,0.0,0.0,0.0,0.0
+Expected Value,stable,281,0.0,0.0,0.0,0.0
+Random,stable,282,0.01,0.01,0.0,0.0
+Lowest Cost,stable,282,0.01,0.01,0.0,0.0
+Highest Approval,stable,282,0.0,0.0,0.0,0.0
+Expected Value,stable,282,0.0,0.0,0.0,0.0
+Random,stable,283,0.0,0.0,0.0,0.0
+Lowest Cost,stable,283,0.01,0.01,0.0,0.0
+Highest Approval,stable,283,0.0,0.0,0.0,0.0
+Expected Value,stable,283,0.0,0.0,0.0,0.0
+Random,stable,284,0.0,0.0,0.0,0.0
+Lowest Cost,stable,284,0.01,0.01,0.0,0.0
+Highest Approval,stable,284,0.0,0.0,0.0,0.0
+Expected Value,stable,284,0.0,0.0,0.0,0.0
+Random,stable,285,0.0,0.0,0.0,0.0
+Lowest Cost,stable,285,0.01,0.01,0.0,0.0
+Highest Approval,stable,285,0.0,0.0,0.0,0.0
+Expected Value,stable,285,0.0,0.0,0.0,0.0
+Random,stable,286,0.0,0.0,0.0,0.0
+Lowest Cost,stable,286,0.01,0.01,0.0,0.0
+Highest Approval,stable,286,0.0,0.0,0.0,0.0
+Expected Value,stable,286,0.0,0.0,0.0,0.0
+Random,stable,287,0.01,0.01,0.0,0.0
+Lowest Cost,stable,287,0.01,0.01,0.0,0.0
+Highest Approval,stable,287,0.0,0.0,0.0,0.0
+Expected Value,stable,287,0.0,0.0,0.0,0.0
+Random,stable,288,0.0,0.0,0.0,0.0
+Lowest Cost,stable,288,0.01,0.01,0.0,0.0
+Highest Approval,stable,288,0.0,0.0,0.0,0.0
+Expected Value,stable,288,0.0,0.0,0.0,0.0
+Random,stable,289,0.01,0.01,0.0,0.0
+Lowest Cost,stable,289,0.01,0.01,0.0,0.0
+Highest Approval,stable,289,0.0,0.0,0.0,0.0
+Expected Value,stable,289,0.0,0.0,0.0,0.0
+Random,stable,290,0.01,0.01,0.0,0.0
+Lowest Cost,stable,290,0.01,0.01,0.0,0.0
+Highest Approval,stable,290,0.0,0.0,0.0,0.0
+Expected Value,stable,290,0.0,0.0,0.0,0.0
+Random,stable,291,0.0,0.0,0.0,0.0
+Lowest Cost,stable,291,0.01,0.01,0.0,0.0
+Highest Approval,stable,291,0.0,0.0,0.0,0.0
+Expected Value,stable,291,0.0,0.0,0.0,0.0
+Random,stable,292,0.0,0.0,0.0,0.0
+Lowest Cost,stable,292,0.01,0.01,0.0,0.0
+Highest Approval,stable,292,0.0,0.0,0.0,0.0
+Expected Value,stable,292,0.0,0.0,0.0,0.0
+Random,stable,293,0.01,0.01,0.0,0.0
+Lowest Cost,stable,293,0.01,0.01,0.0,0.0
+Highest Approval,stable,293,0.0,0.0,0.0,0.0
+Expected Value,stable,293,0.0,0.0,0.0,0.0
+Random,stable,294,0.0,0.0,0.0,0.0
+Lowest Cost,stable,294,0.01,0.01,0.0,0.0
+Highest Approval,stable,294,0.0,0.0,0.0,0.0
+Expected Value,stable,294,0.0,0.0,0.0,0.0
+Random,stable,295,0.0,0.0,0.0,0.0
+Lowest Cost,stable,295,0.01,0.01,0.0,0.0
+Highest Approval,stable,295,0.0,0.0,0.0,0.0
+Expected Value,stable,295,0.0,0.0,0.0,0.0
+Random,stable,296,0.0,0.0,0.0,0.0
+Lowest Cost,stable,296,0.01,0.01,0.0,0.0
+Highest Approval,stable,296,0.0,0.0,0.0,0.0
+Expected Value,stable,296,0.0,0.0,0.0,0.0
+Random,stable,297,0.0,0.0,0.0,0.0
+Lowest Cost,stable,297,0.01,0.01,0.0,0.0
+Highest Approval,stable,297,0.0,0.0,0.0,0.0
+Expected Value,stable,297,0.0,0.0,0.0,0.0
+Random,stable,298,0.0,0.0,0.0,0.0
+Lowest Cost,stable,298,0.01,0.01,0.0,0.0
+Highest Approval,stable,298,0.0,0.0,0.0,0.0
+Expected Value,stable,298,0.0,0.0,0.0,0.0
+Random,stable,299,0.0,0.0,0.0,0.0
+Lowest Cost,stable,299,0.01,0.01,0.0,0.0
+Highest Approval,stable,299,0.0,0.0,0.0,0.0
+Expected Value,stable,299,0.0,0.0,0.0,0.0
+Random,stable,300,0.01,0.01,0.0,0.0
+Lowest Cost,stable,300,0.01,0.01,0.0,0.0
+Highest Approval,stable,300,0.0,0.0,0.0,0.0
+Expected Value,stable,300,0.0,0.0,0.0,0.0
+Random,stable,301,0.0,0.0,0.0,0.0
+Lowest Cost,stable,301,0.01,0.01,0.0,0.0
+Highest Approval,stable,301,0.0,0.0,0.0,0.0
+Expected Value,stable,301,0.0,0.0,0.0,0.0
+Random,stable,302,0.0,0.0,0.0,0.0
+Lowest Cost,stable,302,0.01,0.01,0.0,0.0
+Highest Approval,stable,302,0.0,0.0,0.0,0.0
+Expected Value,stable,302,0.0,0.0,0.0,0.0
+Random,stable,303,0.0,0.0,0.0,0.0
+Lowest Cost,stable,303,0.01,0.01,0.0,0.0
+Highest Approval,stable,303,0.0,0.0,0.0,0.0
+Expected Value,stable,303,0.0,0.0,0.0,0.0
+Random,stable,304,0.01,0.01,0.0,0.0
+Lowest Cost,stable,304,0.01,0.01,0.0,0.0
+Highest Approval,stable,304,0.0,0.0,0.0,0.0
+Expected Value,stable,304,0.0,0.0,0.0,0.0
+Random,stable,305,0.0,0.0,0.0,0.0
+Lowest Cost,stable,305,0.01,0.01,0.0,0.0
+Highest Approval,stable,305,0.0,0.0,0.0,0.0
+Expected Value,stable,305,0.0,0.0,0.0,0.0
+Random,stable,306,0.0,0.0,0.0,0.0
+Lowest Cost,stable,306,0.01,0.01,0.0,0.0
+Highest Approval,stable,306,0.0,0.0,0.0,0.0
+Expected Value,stable,306,0.0,0.0,0.0,0.0
+Random,stable,307,0.01,0.01,0.0,0.0
+Lowest Cost,stable,307,0.01,0.01,0.0,0.0
+Highest Approval,stable,307,0.0,0.0,0.0,0.0
+Expected Value,stable,307,0.0,0.0,0.0,0.0
+Random,stable,308,0.0,0.0,0.0,0.0
+Lowest Cost,stable,308,0.0,0.0,0.0,0.0
+Highest Approval,stable,308,0.0,0.0,0.0,0.0
+Expected Value,stable,308,0.0,0.0,0.0,0.0
+Random,stable,309,0.01,0.01,0.0,0.0
+Lowest Cost,stable,309,0.01,0.01,0.0,0.0
+Highest Approval,stable,309,0.0,0.0,0.0,0.0
+Expected Value,stable,309,0.0,0.0,0.0,0.0
+Random,stable,310,0.0,0.0,0.0,0.0
+Lowest Cost,stable,310,0.01,0.01,0.0,0.0
+Highest Approval,stable,310,0.0,0.0,0.0,0.0
+Expected Value,stable,310,0.0,0.0,0.0,0.0
+Random,stable,311,0.0,0.0,0.0,0.0
+Lowest Cost,stable,311,0.01,0.01,0.0,0.0
+Highest Approval,stable,311,0.0,0.0,0.0,0.0
+Expected Value,stable,311,0.0,0.0,0.0,0.0
+Random,stable,312,0.0,0.0,0.0,0.0
+Lowest Cost,stable,312,0.01,0.01,0.0,0.0
+Highest Approval,stable,312,0.0,0.0,0.0,0.0
+Expected Value,stable,312,0.0,0.0,0.0,0.0
+Random,stable,313,0.0,0.0,0.0,0.0
+Lowest Cost,stable,313,0.0,0.0,0.0,0.0
+Highest Approval,stable,313,0.0,0.0,0.0,0.0
+Expected Value,stable,313,0.0,0.0,0.0,0.0
+Random,stable,314,0.0,0.0,0.0,0.0
+Lowest Cost,stable,314,0.01,0.01,0.0,0.0
+Highest Approval,stable,314,0.0,0.0,0.0,0.0
+Expected Value,stable,314,0.0,0.0,0.0,0.0
+Random,stable,315,0.01,0.01,0.0,0.0
+Lowest Cost,stable,315,0.01,0.01,0.0,0.0
+Highest Approval,stable,315,0.0,0.0,0.0,0.0
+Expected Value,stable,315,0.0,0.0,0.0,0.0
+Random,stable,316,0.0,0.0,0.0,0.0
+Lowest Cost,stable,316,0.01,0.01,0.0,0.0
+Highest Approval,stable,316,0.0,0.0,0.0,0.0
+Expected Value,stable,316,0.0,0.0,0.0,0.0
+Random,stable,317,0.0,0.0,0.0,0.0
+Lowest Cost,stable,317,0.01,0.01,0.0,0.0
+Highest Approval,stable,317,0.0,0.0,0.0,0.0
+Expected Value,stable,317,0.0,0.0,0.0,0.0
+Random,stable,318,0.0,0.0,0.0,0.0
+Lowest Cost,stable,318,0.01,0.01,0.0,0.0
+Highest Approval,stable,318,0.0,0.0,0.0,0.0
+Expected Value,stable,318,0.0,0.0,0.0,0.0
+Random,stable,319,0.0,0.0,0.0,0.0
+Lowest Cost,stable,319,0.0,0.0,0.0,0.0
+Highest Approval,stable,319,0.0,0.0,0.0,0.0
+Expected Value,stable,319,0.0,0.0,0.0,0.0
+Random,stable,320,0.0,0.0,0.0,0.0
+Lowest Cost,stable,320,0.01,0.01,0.0,0.0
+Highest Approval,stable,320,0.0,0.0,0.0,0.0
+Expected Value,stable,320,0.0,0.0,0.0,0.0
+Random,stable,321,0.01,0.01,0.0,0.0
+Lowest Cost,stable,321,0.01,0.01,0.0,0.0
+Highest Approval,stable,321,0.0,0.0,0.0,0.0
+Expected Value,stable,321,0.0,0.0,0.0,0.0
+Random,stable,322,0.0,0.0,0.0,0.0
+Lowest Cost,stable,322,0.0,0.0,0.0,0.0
+Highest Approval,stable,322,0.0,0.0,0.0,0.0
+Expected Value,stable,322,0.0,0.0,0.0,0.0
+Random,stable,323,0.0,0.0,0.0,0.0
+Lowest Cost,stable,323,0.01,0.01,0.0,0.0
+Highest Approval,stable,323,0.0,0.0,0.0,0.0
+Expected Value,stable,323,0.0,0.0,0.0,0.0
+Random,stable,324,0.0,0.0,0.0,0.0
+Lowest Cost,stable,324,0.01,0.01,0.0,0.0
+Highest Approval,stable,324,0.0,0.0,0.0,0.0
+Expected Value,stable,324,0.0,0.0,0.0,0.0
+Random,stable,325,0.01,0.01,0.0,0.0
+Lowest Cost,stable,325,0.01,0.01,0.0,0.0
+Highest Approval,stable,325,0.0,0.0,0.0,0.0
+Expected Value,stable,325,0.0,0.0,0.0,0.0
+Random,stable,326,0.0,0.0,0.0,0.0
+Lowest Cost,stable,326,0.01,0.01,0.0,0.0
+Highest Approval,stable,326,0.0,0.0,0.0,0.0
+Expected Value,stable,326,0.0,0.0,0.0,0.0
+Random,stable,327,0.0,0.0,0.0,0.0
+Lowest Cost,stable,327,0.01,0.01,0.0,0.0
+Highest Approval,stable,327,0.0,0.0,0.0,0.0
+Expected Value,stable,327,0.0,0.0,0.0,0.0
+Random,stable,328,0.01,0.01,0.0,0.0
+Lowest Cost,stable,328,0.01,0.01,0.0,0.0
+Highest Approval,stable,328,0.0,0.0,0.0,0.0
+Expected Value,stable,328,0.0,0.0,0.0,0.0
+Random,stable,329,0.0,0.0,0.0,0.0
+Lowest Cost,stable,329,0.01,0.01,0.0,0.0
+Highest Approval,stable,329,0.0,0.0,0.0,0.0
+Expected Value,stable,329,0.0,0.0,0.0,0.0
+Random,permanent_disruption,230,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,230,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,230,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,230,0.0,0.0,0.0,0.0
+Random,permanent_disruption,231,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,231,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,231,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,231,0.0,0.0,0.0,0.0
+Random,permanent_disruption,232,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,232,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,232,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,232,0.0,0.0,0.0,0.0
+Random,permanent_disruption,233,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,233,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,233,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,233,0.0,0.0,0.0,0.0
+Random,permanent_disruption,234,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,234,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,234,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,234,0.0,0.0,0.0,0.0
+Random,permanent_disruption,235,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,235,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,235,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,235,0.0,0.0,0.0,0.0
+Random,permanent_disruption,236,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,236,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,236,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,236,0.0,0.0,0.0,0.0
+Random,permanent_disruption,237,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,237,0.0,0.0,0.0,0.0
+Highest Approval,permanent_disruption,237,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,237,0.0,0.0,0.0,0.0
+Random,permanent_disruption,238,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,238,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,238,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,238,0.0,0.0,0.0,0.0
+Random,permanent_disruption,239,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,239,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,239,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,239,0.0,0.0,0.0,0.0
+Random,permanent_disruption,240,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,240,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,240,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,240,0.0,0.0,0.0,0.0
+Random,permanent_disruption,241,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,241,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,241,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,241,0.0,0.0,0.0,0.0
+Random,permanent_disruption,242,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,242,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,242,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,242,0.0,0.0,0.0,0.0
+Random,permanent_disruption,243,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,243,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,243,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,243,0.0,0.0,0.0,0.0
+Random,permanent_disruption,244,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,244,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,244,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,244,0.0,0.0,0.0,0.0
+Random,permanent_disruption,245,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,245,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,245,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,245,0.0,0.0,0.0,0.0
+Random,permanent_disruption,246,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,246,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,246,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,246,0.0,0.0,0.0,0.0
+Random,permanent_disruption,247,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,247,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,247,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,247,0.0,0.0,0.0,0.0
+Random,permanent_disruption,248,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,248,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,248,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,248,0.0,0.0,0.0,0.0
+Random,permanent_disruption,249,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,249,0.0,0.0,0.0,0.0
+Highest Approval,permanent_disruption,249,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,249,0.0,0.0,0.0,0.0
+Random,permanent_disruption,250,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,250,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,250,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,250,0.0,0.0,0.0,0.0
+Random,permanent_disruption,251,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,251,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,251,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,251,0.0,0.0,0.0,0.0
+Random,permanent_disruption,252,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,252,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,252,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,252,0.0,0.0,0.0,0.0
+Random,permanent_disruption,253,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,253,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,253,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,253,0.0,0.0,0.0,0.0
+Random,permanent_disruption,254,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,254,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,254,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,254,0.0,0.0,0.0,0.0
+Random,permanent_disruption,255,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,255,0.0,0.0,0.0,0.0
+Highest Approval,permanent_disruption,255,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,255,0.0,0.0,0.0,0.0
+Random,permanent_disruption,256,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,256,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,256,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,256,0.0,0.0,0.0,0.0
+Random,permanent_disruption,257,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,257,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,257,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,257,0.0,0.0,0.0,0.0
+Random,permanent_disruption,258,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,258,0.0,0.0,0.0,0.0
+Highest Approval,permanent_disruption,258,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,258,0.0,0.0,0.0,0.0
+Random,permanent_disruption,259,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,259,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,259,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,259,0.0,0.0,0.0,0.0
+Random,permanent_disruption,260,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,260,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,260,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,260,0.0,0.0,0.0,0.0
+Random,permanent_disruption,261,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,261,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,261,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,261,0.0,0.0,0.0,0.0
+Random,permanent_disruption,262,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,262,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,262,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,262,0.0,0.0,0.0,0.0
+Random,permanent_disruption,263,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,263,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,263,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,263,0.0,0.0,0.0,0.0
+Random,permanent_disruption,264,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,264,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,264,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,264,0.0,0.0,0.0,0.0
+Random,permanent_disruption,265,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,265,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,265,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,265,0.0,0.0,0.0,0.0
+Random,permanent_disruption,266,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,266,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,266,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,266,0.0,0.0,0.0,0.0
+Random,permanent_disruption,267,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,267,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,267,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,267,0.0,0.0,0.0,0.0
+Random,permanent_disruption,268,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,268,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,268,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,268,0.0,0.0,0.0,0.0
+Random,permanent_disruption,269,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,269,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,269,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,269,0.0,0.0,0.0,0.0
+Random,permanent_disruption,270,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,270,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,270,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,270,0.0,0.0,0.0,0.0
+Random,permanent_disruption,271,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,271,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,271,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,271,0.0,0.0,0.0,0.0
+Random,permanent_disruption,272,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,272,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,272,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,272,0.0,0.0,0.0,0.0
+Random,permanent_disruption,273,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,273,0.0,0.0,0.0,0.0
+Highest Approval,permanent_disruption,273,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,273,0.0,0.0,0.0,0.0
+Random,permanent_disruption,274,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,274,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,274,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,274,0.0,0.0,0.0,0.0
+Random,permanent_disruption,275,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,275,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,275,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,275,0.0,0.0,0.0,0.0
+Random,permanent_disruption,276,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,276,0.0,0.0,0.0,0.0
+Highest Approval,permanent_disruption,276,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,276,0.0,0.0,0.0,0.0
+Random,permanent_disruption,277,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,277,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,277,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,277,0.0,0.0,0.0,0.0
+Random,permanent_disruption,278,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,278,0.0,0.0,0.0,0.0
+Highest Approval,permanent_disruption,278,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,278,0.0,0.0,0.0,0.0
+Random,permanent_disruption,279,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,279,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,279,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,279,0.0,0.0,0.0,0.0
+Random,permanent_disruption,280,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,280,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,280,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,280,0.0,0.0,0.0,0.0
+Random,permanent_disruption,281,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,281,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,281,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,281,0.0,0.0,0.0,0.0
+Random,permanent_disruption,282,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,282,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,282,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,282,0.0,0.0,0.0,0.0
+Random,permanent_disruption,283,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,283,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,283,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,283,0.0,0.0,0.0,0.0
+Random,permanent_disruption,284,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,284,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,284,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,284,0.0,0.0,0.0,0.0
+Random,permanent_disruption,285,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,285,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,285,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,285,0.0,0.0,0.0,0.0
+Random,permanent_disruption,286,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,286,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,286,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,286,0.0,0.0,0.0,0.0
+Random,permanent_disruption,287,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,287,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,287,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,287,0.0,0.0,0.0,0.0
+Random,permanent_disruption,288,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,288,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,288,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,288,0.0,0.0,0.0,0.0
+Random,permanent_disruption,289,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,289,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,289,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,289,0.0,0.0,0.0,0.0
+Random,permanent_disruption,290,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,290,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,290,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,290,0.0,0.0,0.0,0.0
+Random,permanent_disruption,291,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,291,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,291,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,291,0.0,0.0,0.0,0.0
+Random,permanent_disruption,292,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,292,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,292,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,292,0.0,0.0,0.0,0.0
+Random,permanent_disruption,293,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,293,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,293,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,293,0.0,0.0,0.0,0.0
+Random,permanent_disruption,294,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,294,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,294,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,294,0.0,0.0,0.0,0.0
+Random,permanent_disruption,295,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,295,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,295,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,295,0.0,0.0,0.0,0.0
+Random,permanent_disruption,296,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,296,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,296,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,296,0.0,0.0,0.0,0.0
+Random,permanent_disruption,297,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,297,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,297,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,297,0.0,0.0,0.0,0.0
+Random,permanent_disruption,298,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,298,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,298,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,298,0.0,0.0,0.0,0.0
+Random,permanent_disruption,299,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,299,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,299,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,299,0.0,0.0,0.0,0.0
+Random,permanent_disruption,300,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,300,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,300,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,300,0.0,0.0,0.0,0.0
+Random,permanent_disruption,301,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,301,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,301,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,301,0.0,0.0,0.0,0.0
+Random,permanent_disruption,302,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,302,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,302,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,302,0.0,0.0,0.0,0.0
+Random,permanent_disruption,303,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,303,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,303,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,303,0.0,0.0,0.0,0.0
+Random,permanent_disruption,304,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,304,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,304,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,304,0.0,0.0,0.0,0.0
+Random,permanent_disruption,305,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,305,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,305,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,305,0.0,0.0,0.0,0.0
+Random,permanent_disruption,306,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,306,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,306,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,306,0.0,0.0,0.0,0.0
+Random,permanent_disruption,307,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,307,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,307,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,307,0.0,0.0,0.0,0.0
+Random,permanent_disruption,308,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,308,0.0,0.0,0.0,0.0
+Highest Approval,permanent_disruption,308,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,308,0.0,0.0,0.0,0.0
+Random,permanent_disruption,309,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,309,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,309,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,309,0.0,0.0,0.0,0.0
+Random,permanent_disruption,310,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,310,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,310,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,310,0.0,0.0,0.0,0.0
+Random,permanent_disruption,311,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,311,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,311,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,311,0.0,0.0,0.0,0.0
+Random,permanent_disruption,312,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,312,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,312,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,312,0.0,0.0,0.0,0.0
+Random,permanent_disruption,313,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,313,0.0,0.0,0.0,0.0
+Highest Approval,permanent_disruption,313,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,313,0.0,0.0,0.0,0.0
+Random,permanent_disruption,314,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,314,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,314,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,314,0.0,0.0,0.0,0.0
+Random,permanent_disruption,315,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,315,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,315,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,315,0.0,0.0,0.0,0.0
+Random,permanent_disruption,316,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,316,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,316,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,316,0.0,0.0,0.0,0.0
+Random,permanent_disruption,317,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,317,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,317,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,317,0.0,0.0,0.0,0.0
+Random,permanent_disruption,318,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,318,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,318,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,318,0.0,0.0,0.0,0.0
+Random,permanent_disruption,319,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,319,0.0,0.0,0.0,0.0
+Highest Approval,permanent_disruption,319,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,319,0.0,0.0,0.0,0.0
+Random,permanent_disruption,320,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,320,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,320,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,320,0.0,0.0,0.0,0.0
+Random,permanent_disruption,321,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,321,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,321,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,321,0.0,0.0,0.0,0.0
+Random,permanent_disruption,322,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,322,0.0,0.0,0.0,0.0
+Highest Approval,permanent_disruption,322,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,322,0.0,0.0,0.0,0.0
+Random,permanent_disruption,323,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,323,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,323,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,323,0.0,0.0,0.0,0.0
+Random,permanent_disruption,324,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,324,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,324,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,324,0.0,0.0,0.0,0.0
+Random,permanent_disruption,325,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,325,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,325,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,325,0.0,0.0,0.0,0.0
+Random,permanent_disruption,326,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,326,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,326,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,326,0.0,0.0,0.0,0.0
+Random,permanent_disruption,327,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,327,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,327,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,327,0.0,0.0,0.0,0.0
+Random,permanent_disruption,328,0.01,0.01,0.0,0.0
+Lowest Cost,permanent_disruption,328,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,328,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,328,0.0,0.0,0.0,0.0
+Random,permanent_disruption,329,0.0,0.0,0.0,0.0
+Lowest Cost,permanent_disruption,329,0.01,0.01,0.0,0.0
+Highest Approval,permanent_disruption,329,0.0,0.0,0.0,0.0
+Expected Value,permanent_disruption,329,0.0,0.0,0.0,0.0
+Random,temporary_disruption,230,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,230,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,230,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,230,0.0,0.0,0.0,0.0
+Random,temporary_disruption,231,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,231,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,231,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,231,0.0,0.0,0.0,0.0
+Random,temporary_disruption,232,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,232,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,232,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,232,0.0,0.0,0.0,0.0
+Random,temporary_disruption,233,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,233,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,233,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,233,0.0,0.0,0.0,0.0
+Random,temporary_disruption,234,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,234,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,234,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,234,0.0,0.0,0.0,0.0
+Random,temporary_disruption,235,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,235,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,235,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,235,0.0,0.0,0.0,0.0
+Random,temporary_disruption,236,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,236,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,236,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,236,0.0,0.0,0.0,0.0
+Random,temporary_disruption,237,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,237,0.0,0.0,0.0,0.0
+Highest Approval,temporary_disruption,237,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,237,0.0,0.0,0.0,0.0
+Random,temporary_disruption,238,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,238,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,238,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,238,0.0,0.0,0.0,0.0
+Random,temporary_disruption,239,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,239,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,239,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,239,0.0,0.0,0.0,0.0
+Random,temporary_disruption,240,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,240,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,240,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,240,0.0,0.0,0.0,0.0
+Random,temporary_disruption,241,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,241,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,241,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,241,0.0,0.0,0.0,0.0
+Random,temporary_disruption,242,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,242,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,242,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,242,0.0,0.0,0.0,0.0
+Random,temporary_disruption,243,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,243,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,243,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,243,0.0,0.0,0.0,0.0
+Random,temporary_disruption,244,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,244,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,244,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,244,0.0,0.0,0.0,0.0
+Random,temporary_disruption,245,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,245,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,245,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,245,0.0,0.0,0.0,0.0
+Random,temporary_disruption,246,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,246,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,246,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,246,0.0,0.0,0.0,0.0
+Random,temporary_disruption,247,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,247,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,247,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,247,0.0,0.0,0.0,0.0
+Random,temporary_disruption,248,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,248,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,248,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,248,0.0,0.0,0.0,0.0
+Random,temporary_disruption,249,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,249,0.0,0.0,0.0,0.0
+Highest Approval,temporary_disruption,249,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,249,0.0,0.0,0.0,0.0
+Random,temporary_disruption,250,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,250,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,250,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,250,0.0,0.0,0.0,0.0
+Random,temporary_disruption,251,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,251,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,251,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,251,0.0,0.0,0.0,0.0
+Random,temporary_disruption,252,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,252,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,252,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,252,0.0,0.0,0.0,0.0
+Random,temporary_disruption,253,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,253,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,253,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,253,0.0,0.0,0.0,0.0
+Random,temporary_disruption,254,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,254,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,254,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,254,0.0,0.0,0.0,0.0
+Random,temporary_disruption,255,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,255,0.0,0.0,0.0,0.0
+Highest Approval,temporary_disruption,255,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,255,0.0,0.0,0.0,0.0
+Random,temporary_disruption,256,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,256,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,256,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,256,0.0,0.0,0.0,0.0
+Random,temporary_disruption,257,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,257,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,257,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,257,0.0,0.0,0.0,0.0
+Random,temporary_disruption,258,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,258,0.0,0.0,0.0,0.0
+Highest Approval,temporary_disruption,258,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,258,0.0,0.0,0.0,0.0
+Random,temporary_disruption,259,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,259,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,259,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,259,0.0,0.0,0.0,0.0
+Random,temporary_disruption,260,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,260,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,260,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,260,0.0,0.0,0.0,0.0
+Random,temporary_disruption,261,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,261,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,261,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,261,0.0,0.0,0.0,0.0
+Random,temporary_disruption,262,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,262,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,262,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,262,0.0,0.0,0.0,0.0
+Random,temporary_disruption,263,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,263,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,263,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,263,0.0,0.0,0.0,0.0
+Random,temporary_disruption,264,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,264,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,264,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,264,0.0,0.0,0.0,0.0
+Random,temporary_disruption,265,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,265,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,265,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,265,0.0,0.0,0.0,0.0
+Random,temporary_disruption,266,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,266,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,266,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,266,0.0,0.0,0.0,0.0
+Random,temporary_disruption,267,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,267,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,267,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,267,0.0,0.0,0.0,0.0
+Random,temporary_disruption,268,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,268,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,268,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,268,0.0,0.0,0.0,0.0
+Random,temporary_disruption,269,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,269,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,269,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,269,0.0,0.0,0.0,0.0
+Random,temporary_disruption,270,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,270,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,270,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,270,0.0,0.0,0.0,0.0
+Random,temporary_disruption,271,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,271,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,271,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,271,0.0,0.0,0.0,0.0
+Random,temporary_disruption,272,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,272,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,272,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,272,0.0,0.0,0.0,0.0
+Random,temporary_disruption,273,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,273,0.0,0.0,0.0,0.0
+Highest Approval,temporary_disruption,273,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,273,0.0,0.0,0.0,0.0
+Random,temporary_disruption,274,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,274,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,274,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,274,0.0,0.0,0.0,0.0
+Random,temporary_disruption,275,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,275,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,275,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,275,0.0,0.0,0.0,0.0
+Random,temporary_disruption,276,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,276,0.0,0.0,0.0,0.0
+Highest Approval,temporary_disruption,276,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,276,0.0,0.0,0.0,0.0
+Random,temporary_disruption,277,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,277,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,277,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,277,0.0,0.0,0.0,0.0
+Random,temporary_disruption,278,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,278,0.0,0.0,0.0,0.0
+Highest Approval,temporary_disruption,278,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,278,0.0,0.0,0.0,0.0
+Random,temporary_disruption,279,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,279,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,279,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,279,0.0,0.0,0.0,0.0
+Random,temporary_disruption,280,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,280,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,280,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,280,0.0,0.0,0.0,0.0
+Random,temporary_disruption,281,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,281,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,281,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,281,0.0,0.0,0.0,0.0
+Random,temporary_disruption,282,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,282,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,282,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,282,0.0,0.0,0.0,0.0
+Random,temporary_disruption,283,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,283,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,283,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,283,0.0,0.0,0.0,0.0
+Random,temporary_disruption,284,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,284,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,284,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,284,0.0,0.0,0.0,0.0
+Random,temporary_disruption,285,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,285,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,285,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,285,0.0,0.0,0.0,0.0
+Random,temporary_disruption,286,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,286,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,286,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,286,0.0,0.0,0.0,0.0
+Random,temporary_disruption,287,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,287,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,287,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,287,0.0,0.0,0.0,0.0
+Random,temporary_disruption,288,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,288,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,288,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,288,0.0,0.0,0.0,0.0
+Random,temporary_disruption,289,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,289,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,289,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,289,0.0,0.0,0.0,0.0
+Random,temporary_disruption,290,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,290,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,290,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,290,0.0,0.0,0.0,0.0
+Random,temporary_disruption,291,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,291,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,291,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,291,0.0,0.0,0.0,0.0
+Random,temporary_disruption,292,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,292,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,292,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,292,0.0,0.0,0.0,0.0
+Random,temporary_disruption,293,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,293,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,293,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,293,0.0,0.0,0.0,0.0
+Random,temporary_disruption,294,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,294,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,294,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,294,0.0,0.0,0.0,0.0
+Random,temporary_disruption,295,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,295,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,295,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,295,0.0,0.0,0.0,0.0
+Random,temporary_disruption,296,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,296,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,296,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,296,0.0,0.0,0.0,0.0
+Random,temporary_disruption,297,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,297,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,297,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,297,0.0,0.0,0.0,0.0
+Random,temporary_disruption,298,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,298,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,298,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,298,0.0,0.0,0.0,0.0
+Random,temporary_disruption,299,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,299,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,299,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,299,0.0,0.0,0.0,0.0
+Random,temporary_disruption,300,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,300,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,300,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,300,0.0,0.0,0.0,0.0
+Random,temporary_disruption,301,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,301,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,301,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,301,0.0,0.0,0.0,0.0
+Random,temporary_disruption,302,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,302,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,302,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,302,0.0,0.0,0.0,0.0
+Random,temporary_disruption,303,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,303,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,303,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,303,0.0,0.0,0.0,0.0
+Random,temporary_disruption,304,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,304,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,304,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,304,0.0,0.0,0.0,0.0
+Random,temporary_disruption,305,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,305,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,305,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,305,0.0,0.0,0.0,0.0
+Random,temporary_disruption,306,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,306,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,306,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,306,0.0,0.0,0.0,0.0
+Random,temporary_disruption,307,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,307,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,307,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,307,0.0,0.0,0.0,0.0
+Random,temporary_disruption,308,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,308,0.0,0.0,0.0,0.0
+Highest Approval,temporary_disruption,308,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,308,0.0,0.0,0.0,0.0
+Random,temporary_disruption,309,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,309,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,309,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,309,0.0,0.0,0.0,0.0
+Random,temporary_disruption,310,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,310,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,310,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,310,0.0,0.0,0.0,0.0
+Random,temporary_disruption,311,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,311,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,311,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,311,0.0,0.0,0.0,0.0
+Random,temporary_disruption,312,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,312,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,312,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,312,0.0,0.0,0.0,0.0
+Random,temporary_disruption,313,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,313,0.0,0.0,0.0,0.0
+Highest Approval,temporary_disruption,313,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,313,0.0,0.0,0.0,0.0
+Random,temporary_disruption,314,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,314,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,314,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,314,0.0,0.0,0.0,0.0
+Random,temporary_disruption,315,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,315,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,315,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,315,0.0,0.0,0.0,0.0
+Random,temporary_disruption,316,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,316,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,316,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,316,0.0,0.0,0.0,0.0
+Random,temporary_disruption,317,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,317,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,317,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,317,0.0,0.0,0.0,0.0
+Random,temporary_disruption,318,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,318,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,318,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,318,0.0,0.0,0.0,0.0
+Random,temporary_disruption,319,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,319,0.0,0.0,0.0,0.0
+Highest Approval,temporary_disruption,319,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,319,0.0,0.0,0.0,0.0
+Random,temporary_disruption,320,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,320,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,320,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,320,0.0,0.0,0.0,0.0
+Random,temporary_disruption,321,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,321,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,321,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,321,0.0,0.0,0.0,0.0
+Random,temporary_disruption,322,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,322,0.0,0.0,0.0,0.0
+Highest Approval,temporary_disruption,322,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,322,0.0,0.0,0.0,0.0
+Random,temporary_disruption,323,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,323,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,323,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,323,0.0,0.0,0.0,0.0
+Random,temporary_disruption,324,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,324,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,324,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,324,0.0,0.0,0.0,0.0
+Random,temporary_disruption,325,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,325,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,325,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,325,0.0,0.0,0.0,0.0
+Random,temporary_disruption,326,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,326,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,326,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,326,0.0,0.0,0.0,0.0
+Random,temporary_disruption,327,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,327,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,327,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,327,0.0,0.0,0.0,0.0
+Random,temporary_disruption,328,0.01,0.01,0.0,0.0
+Lowest Cost,temporary_disruption,328,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,328,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,328,0.0,0.0,0.0,0.0
+Random,temporary_disruption,329,0.0,0.0,0.0,0.0
+Lowest Cost,temporary_disruption,329,0.01,0.01,0.0,0.0
+Highest Approval,temporary_disruption,329,0.0,0.0,0.0,0.0
+Expected Value,temporary_disruption,329,0.0,0.0,0.0,0.0
+Random,gradual_degradation,230,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,230,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,230,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,230,0.0,0.0,0.0,0.0
+Random,gradual_degradation,231,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,231,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,231,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,231,0.0,0.0,0.0,0.0
+Random,gradual_degradation,232,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,232,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,232,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,232,0.0,0.0,0.0,0.0
+Random,gradual_degradation,233,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,233,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,233,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,233,0.0,0.0,0.0,0.0
+Random,gradual_degradation,234,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,234,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,234,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,234,0.0,0.0,0.0,0.0
+Random,gradual_degradation,235,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,235,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,235,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,235,0.0,0.0,0.0,0.0
+Random,gradual_degradation,236,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,236,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,236,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,236,0.0,0.0,0.0,0.0
+Random,gradual_degradation,237,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,237,0.0,0.0,0.0,0.0
+Highest Approval,gradual_degradation,237,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,237,0.0,0.0,0.0,0.0
+Random,gradual_degradation,238,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,238,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,238,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,238,0.0,0.0,0.0,0.0
+Random,gradual_degradation,239,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,239,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,239,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,239,0.0,0.0,0.0,0.0
+Random,gradual_degradation,240,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,240,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,240,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,240,0.0,0.0,0.0,0.0
+Random,gradual_degradation,241,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,241,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,241,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,241,0.0,0.0,0.0,0.0
+Random,gradual_degradation,242,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,242,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,242,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,242,0.0,0.0,0.0,0.0
+Random,gradual_degradation,243,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,243,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,243,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,243,0.0,0.0,0.0,0.0
+Random,gradual_degradation,244,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,244,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,244,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,244,0.0,0.0,0.0,0.0
+Random,gradual_degradation,245,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,245,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,245,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,245,0.0,0.0,0.0,0.0
+Random,gradual_degradation,246,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,246,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,246,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,246,0.0,0.0,0.0,0.0
+Random,gradual_degradation,247,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,247,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,247,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,247,0.0,0.0,0.0,0.0
+Random,gradual_degradation,248,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,248,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,248,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,248,0.0,0.0,0.0,0.0
+Random,gradual_degradation,249,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,249,0.0,0.0,0.0,0.0
+Highest Approval,gradual_degradation,249,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,249,0.0,0.0,0.0,0.0
+Random,gradual_degradation,250,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,250,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,250,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,250,0.0,0.0,0.0,0.0
+Random,gradual_degradation,251,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,251,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,251,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,251,0.0,0.0,0.0,0.0
+Random,gradual_degradation,252,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,252,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,252,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,252,0.0,0.0,0.0,0.0
+Random,gradual_degradation,253,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,253,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,253,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,253,0.0,0.0,0.0,0.0
+Random,gradual_degradation,254,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,254,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,254,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,254,0.0,0.0,0.0,0.0
+Random,gradual_degradation,255,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,255,0.0,0.0,0.0,0.0
+Highest Approval,gradual_degradation,255,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,255,0.0,0.0,0.0,0.0
+Random,gradual_degradation,256,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,256,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,256,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,256,0.0,0.0,0.0,0.0
+Random,gradual_degradation,257,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,257,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,257,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,257,0.0,0.0,0.0,0.0
+Random,gradual_degradation,258,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,258,0.0,0.0,0.0,0.0
+Highest Approval,gradual_degradation,258,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,258,0.0,0.0,0.0,0.0
+Random,gradual_degradation,259,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,259,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,259,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,259,0.0,0.0,0.0,0.0
+Random,gradual_degradation,260,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,260,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,260,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,260,0.0,0.0,0.0,0.0
+Random,gradual_degradation,261,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,261,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,261,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,261,0.0,0.0,0.0,0.0
+Random,gradual_degradation,262,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,262,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,262,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,262,0.0,0.0,0.0,0.0
+Random,gradual_degradation,263,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,263,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,263,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,263,0.0,0.0,0.0,0.0
+Random,gradual_degradation,264,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,264,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,264,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,264,0.0,0.0,0.0,0.0
+Random,gradual_degradation,265,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,265,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,265,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,265,0.0,0.0,0.0,0.0
+Random,gradual_degradation,266,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,266,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,266,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,266,0.0,0.0,0.0,0.0
+Random,gradual_degradation,267,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,267,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,267,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,267,0.0,0.0,0.0,0.0
+Random,gradual_degradation,268,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,268,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,268,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,268,0.0,0.0,0.0,0.0
+Random,gradual_degradation,269,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,269,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,269,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,269,0.0,0.0,0.0,0.0
+Random,gradual_degradation,270,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,270,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,270,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,270,0.0,0.0,0.0,0.0
+Random,gradual_degradation,271,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,271,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,271,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,271,0.0,0.0,0.0,0.0
+Random,gradual_degradation,272,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,272,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,272,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,272,0.0,0.0,0.0,0.0
+Random,gradual_degradation,273,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,273,0.0,0.0,0.0,0.0
+Highest Approval,gradual_degradation,273,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,273,0.0,0.0,0.0,0.0
+Random,gradual_degradation,274,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,274,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,274,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,274,0.0,0.0,0.0,0.0
+Random,gradual_degradation,275,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,275,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,275,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,275,0.0,0.0,0.0,0.0
+Random,gradual_degradation,276,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,276,0.0,0.0,0.0,0.0
+Highest Approval,gradual_degradation,276,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,276,0.0,0.0,0.0,0.0
+Random,gradual_degradation,277,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,277,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,277,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,277,0.0,0.0,0.0,0.0
+Random,gradual_degradation,278,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,278,0.0,0.0,0.0,0.0
+Highest Approval,gradual_degradation,278,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,278,0.0,0.0,0.0,0.0
+Random,gradual_degradation,279,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,279,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,279,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,279,0.0,0.0,0.0,0.0
+Random,gradual_degradation,280,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,280,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,280,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,280,0.0,0.0,0.0,0.0
+Random,gradual_degradation,281,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,281,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,281,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,281,0.0,0.0,0.0,0.0
+Random,gradual_degradation,282,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,282,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,282,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,282,0.0,0.0,0.0,0.0
+Random,gradual_degradation,283,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,283,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,283,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,283,0.0,0.0,0.0,0.0
+Random,gradual_degradation,284,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,284,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,284,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,284,0.0,0.0,0.0,0.0
+Random,gradual_degradation,285,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,285,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,285,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,285,0.0,0.0,0.0,0.0
+Random,gradual_degradation,286,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,286,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,286,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,286,0.0,0.0,0.0,0.0
+Random,gradual_degradation,287,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,287,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,287,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,287,0.0,0.0,0.0,0.0
+Random,gradual_degradation,288,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,288,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,288,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,288,0.0,0.0,0.0,0.0
+Random,gradual_degradation,289,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,289,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,289,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,289,0.0,0.0,0.0,0.0
+Random,gradual_degradation,290,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,290,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,290,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,290,0.0,0.0,0.0,0.0
+Random,gradual_degradation,291,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,291,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,291,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,291,0.0,0.0,0.0,0.0
+Random,gradual_degradation,292,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,292,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,292,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,292,0.0,0.0,0.0,0.0
+Random,gradual_degradation,293,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,293,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,293,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,293,0.0,0.0,0.0,0.0
+Random,gradual_degradation,294,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,294,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,294,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,294,0.0,0.0,0.0,0.0
+Random,gradual_degradation,295,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,295,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,295,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,295,0.0,0.0,0.0,0.0
+Random,gradual_degradation,296,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,296,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,296,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,296,0.0,0.0,0.0,0.0
+Random,gradual_degradation,297,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,297,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,297,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,297,0.0,0.0,0.0,0.0
+Random,gradual_degradation,298,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,298,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,298,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,298,0.0,0.0,0.0,0.0
+Random,gradual_degradation,299,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,299,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,299,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,299,0.0,0.0,0.0,0.0
+Random,gradual_degradation,300,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,300,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,300,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,300,0.0,0.0,0.0,0.0
+Random,gradual_degradation,301,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,301,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,301,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,301,0.0,0.0,0.0,0.0
+Random,gradual_degradation,302,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,302,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,302,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,302,0.0,0.0,0.0,0.0
+Random,gradual_degradation,303,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,303,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,303,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,303,0.0,0.0,0.0,0.0
+Random,gradual_degradation,304,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,304,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,304,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,304,0.0,0.0,0.0,0.0
+Random,gradual_degradation,305,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,305,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,305,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,305,0.0,0.0,0.0,0.0
+Random,gradual_degradation,306,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,306,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,306,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,306,0.0,0.0,0.0,0.0
+Random,gradual_degradation,307,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,307,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,307,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,307,0.0,0.0,0.0,0.0
+Random,gradual_degradation,308,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,308,0.0,0.0,0.0,0.0
+Highest Approval,gradual_degradation,308,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,308,0.0,0.0,0.0,0.0
+Random,gradual_degradation,309,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,309,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,309,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,309,0.0,0.0,0.0,0.0
+Random,gradual_degradation,310,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,310,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,310,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,310,0.0,0.0,0.0,0.0
+Random,gradual_degradation,311,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,311,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,311,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,311,0.0,0.0,0.0,0.0
+Random,gradual_degradation,312,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,312,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,312,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,312,0.0,0.0,0.0,0.0
+Random,gradual_degradation,313,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,313,0.0,0.0,0.0,0.0
+Highest Approval,gradual_degradation,313,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,313,0.0,0.0,0.0,0.0
+Random,gradual_degradation,314,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,314,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,314,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,314,0.0,0.0,0.0,0.0
+Random,gradual_degradation,315,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,315,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,315,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,315,0.0,0.0,0.0,0.0
+Random,gradual_degradation,316,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,316,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,316,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,316,0.0,0.0,0.0,0.0
+Random,gradual_degradation,317,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,317,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,317,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,317,0.0,0.0,0.0,0.0
+Random,gradual_degradation,318,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,318,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,318,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,318,0.0,0.0,0.0,0.0
+Random,gradual_degradation,319,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,319,0.0,0.0,0.0,0.0
+Highest Approval,gradual_degradation,319,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,319,0.0,0.0,0.0,0.0
+Random,gradual_degradation,320,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,320,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,320,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,320,0.0,0.0,0.0,0.0
+Random,gradual_degradation,321,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,321,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,321,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,321,0.0,0.0,0.0,0.0
+Random,gradual_degradation,322,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,322,0.0,0.0,0.0,0.0
+Highest Approval,gradual_degradation,322,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,322,0.0,0.0,0.0,0.0
+Random,gradual_degradation,323,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,323,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,323,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,323,0.0,0.0,0.0,0.0
+Random,gradual_degradation,324,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,324,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,324,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,324,0.0,0.0,0.0,0.0
+Random,gradual_degradation,325,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,325,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,325,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,325,0.0,0.0,0.0,0.0
+Random,gradual_degradation,326,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,326,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,326,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,326,0.0,0.0,0.0,0.0
+Random,gradual_degradation,327,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,327,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,327,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,327,0.0,0.0,0.0,0.0
+Random,gradual_degradation,328,0.01,0.01,0.0,0.0
+Lowest Cost,gradual_degradation,328,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,328,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,328,0.0,0.0,0.0,0.0
+Random,gradual_degradation,329,0.0,0.0,0.0,0.0
+Lowest Cost,gradual_degradation,329,0.01,0.01,0.0,0.0
+Highest Approval,gradual_degradation,329,0.0,0.0,0.0,0.0
+Expected Value,gradual_degradation,329,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,230,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,230,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,230,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,230,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,231,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,231,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,231,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,231,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,232,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,232,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,232,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,232,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,233,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,233,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,233,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,233,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,234,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,234,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,234,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,234,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,235,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,235,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,235,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,235,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,236,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,236,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,236,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,236,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,237,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,237,0.0,0.0,0.0,0.0
+Highest Approval,recurring_disruptions,237,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,237,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,238,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,238,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,238,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,238,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,239,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,239,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,239,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,239,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,240,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,240,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,240,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,240,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,241,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,241,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,241,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,241,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,242,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,242,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,242,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,242,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,243,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,243,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,243,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,243,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,244,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,244,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,244,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,244,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,245,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,245,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,245,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,245,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,246,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,246,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,246,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,246,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,247,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,247,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,247,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,247,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,248,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,248,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,248,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,248,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,249,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,249,0.0,0.0,0.0,0.0
+Highest Approval,recurring_disruptions,249,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,249,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,250,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,250,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,250,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,250,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,251,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,251,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,251,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,251,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,252,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,252,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,252,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,252,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,253,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,253,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,253,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,253,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,254,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,254,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,254,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,254,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,255,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,255,0.0,0.0,0.0,0.0
+Highest Approval,recurring_disruptions,255,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,255,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,256,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,256,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,256,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,256,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,257,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,257,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,257,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,257,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,258,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,258,0.0,0.0,0.0,0.0
+Highest Approval,recurring_disruptions,258,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,258,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,259,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,259,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,259,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,259,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,260,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,260,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,260,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,260,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,261,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,261,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,261,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,261,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,262,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,262,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,262,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,262,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,263,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,263,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,263,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,263,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,264,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,264,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,264,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,264,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,265,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,265,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,265,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,265,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,266,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,266,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,266,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,266,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,267,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,267,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,267,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,267,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,268,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,268,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,268,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,268,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,269,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,269,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,269,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,269,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,270,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,270,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,270,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,270,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,271,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,271,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,271,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,271,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,272,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,272,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,272,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,272,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,273,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,273,0.0,0.0,0.0,0.0
+Highest Approval,recurring_disruptions,273,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,273,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,274,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,274,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,274,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,274,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,275,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,275,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,275,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,275,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,276,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,276,0.0,0.0,0.0,0.0
+Highest Approval,recurring_disruptions,276,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,276,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,277,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,277,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,277,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,277,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,278,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,278,0.0,0.0,0.0,0.0
+Highest Approval,recurring_disruptions,278,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,278,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,279,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,279,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,279,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,279,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,280,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,280,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,280,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,280,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,281,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,281,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,281,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,281,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,282,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,282,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,282,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,282,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,283,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,283,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,283,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,283,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,284,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,284,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,284,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,284,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,285,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,285,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,285,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,285,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,286,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,286,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,286,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,286,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,287,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,287,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,287,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,287,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,288,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,288,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,288,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,288,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,289,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,289,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,289,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,289,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,290,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,290,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,290,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,290,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,291,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,291,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,291,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,291,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,292,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,292,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,292,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,292,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,293,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,293,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,293,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,293,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,294,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,294,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,294,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,294,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,295,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,295,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,295,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,295,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,296,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,296,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,296,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,296,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,297,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,297,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,297,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,297,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,298,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,298,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,298,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,298,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,299,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,299,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,299,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,299,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,300,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,300,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,300,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,300,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,301,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,301,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,301,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,301,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,302,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,302,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,302,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,302,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,303,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,303,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,303,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,303,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,304,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,304,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,304,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,304,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,305,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,305,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,305,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,305,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,306,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,306,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,306,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,306,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,307,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,307,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,307,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,307,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,308,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,308,0.0,0.0,0.0,0.0
+Highest Approval,recurring_disruptions,308,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,308,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,309,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,309,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,309,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,309,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,310,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,310,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,310,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,310,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,311,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,311,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,311,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,311,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,312,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,312,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,312,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,312,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,313,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,313,0.0,0.0,0.0,0.0
+Highest Approval,recurring_disruptions,313,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,313,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,314,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,314,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,314,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,314,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,315,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,315,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,315,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,315,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,316,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,316,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,316,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,316,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,317,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,317,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,317,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,317,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,318,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,318,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,318,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,318,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,319,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,319,0.0,0.0,0.0,0.0
+Highest Approval,recurring_disruptions,319,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,319,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,320,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,320,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,320,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,320,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,321,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,321,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,321,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,321,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,322,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,322,0.0,0.0,0.0,0.0
+Highest Approval,recurring_disruptions,322,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,322,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,323,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,323,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,323,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,323,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,324,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,324,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,324,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,324,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,325,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,325,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,325,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,325,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,326,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,326,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,326,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,326,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,327,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,327,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,327,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,327,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,328,0.01,0.01,0.0,0.0
+Lowest Cost,recurring_disruptions,328,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,328,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,328,0.0,0.0,0.0,0.0
+Random,recurring_disruptions,329,0.0,0.0,0.0,0.0
+Lowest Cost,recurring_disruptions,329,0.01,0.01,0.0,0.0
+Highest Approval,recurring_disruptions,329,0.0,0.0,0.0,0.0
+Expected Value,recurring_disruptions,329,0.0,0.0,0.0,0.0
